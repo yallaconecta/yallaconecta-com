@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seja tradutor parceiro | Tradutor juramentado árabe | YallaConecta</title>
 <meta name="description" content="Cadastre-se como tradutor juramentado parceiro da YallaConecta: tradução árabe-português e português-árabe, com clientes e formatação a cargo da agência.">
-<meta name="keywords" content="tradutor juramentado parceiro, cadastro tradutor juramentado, trabalhe como tradutor árabe, parceria tradutor árabe português, tradutor juramentado árabe, مترجم محلف شريك, مترجم محلف عربي برتغالي">
 <!-- Favicon: monograma YC em petrol + dourado (nao depende de arquivo externo) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%274%27%20fill%3D%27%231A1A1A%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2722%27%20text-anchor%3D%27middle%27%20fill%3D%27%23CC1414%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2715%27%20font-weight%3D%27700%27%3EYC%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="icon" href="favicon.png">
@@ -520,9 +519,9 @@ var MSG = {
   cep:    ['CEP deve ter 8 números.', 'يجب أن يتكون الرمز البريدي من 8 أرقام.'],
   tipo:   ['Marque pelo menos um tipo de tradução.', 'اختر نوع ترجمة واحدًا على الأقل.'],
   consent:['É preciso autorizar o uso dos dados para enviar.', 'يجب الموافقة على استخدام البيانات لإتمام الإرسال.'],
-  ok:     ['Cadastro recebido. Entraremos em contato em breve.', 'تم استلام التسجيل. سنتواصل معك قريبًا.'],
-  err:    ['Não foi possível enviar agora. Tente de novo ou fale pelo WhatsApp.', 'تعذّر الإرسال الآن. حاول مرة أخرى أو تواصل عبر واتساب.'],
-  off:    ['O envio online está sendo ativado. Enquanto isso, fale com a gente pelo WhatsApp que registramos seu cadastro.', 'الإرسال الإلكتروني قيد التفعيل. في الوقت الحالي، تواصل معنا عبر واتساب وسنسجّل بياناتك.']
+  ok:     ['Abrimos o WhatsApp com seu cadastro pré-escrito. É só revisar e tocar em enviar.', 'فتحنا واتساب ورسالة التسجيل جاهزة مكتوبة. راجعها وأرسلها.'],
+  err:    ['Não foi possível abrir o WhatsApp. Fale com a gente em +55 41 99211-2999.', 'تعذّر فتح واتساب. تواصل معنا على +55 41 99211-2999.'],
+  off:    ['Abrimos o WhatsApp com seu cadastro pré-escrito. É só revisar e tocar em enviar.', 'فتحنا واتساب ورسالة التسجيل جاهزة مكتوبة. راجعها وأرسلها.']
 };
 function isAr(){ return document.documentElement.dir === 'rtl'; }
 function txt(k){ return MSG[k][isAr() ? 1 : 0]; }
@@ -620,18 +619,38 @@ document.getElementById('f-tradutor').addEventListener('submit', function(ev){
   var form = ev.target;
   if (form.website && form.website.value) return; /* campo armadilha para robôs */
   if (!validateForm(form)) { showMsg('warn', 'review'); return; }
-  if (!FORM_ENDPOINT) { showMsg('warn', 'off'); return; }
 
-  var btn = document.getElementById('f-enviar');
-  btn.disabled = true;
-  fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
-    .then(function(r){
-      if (!r.ok) throw new Error('falha');
-      form.reset();
-      showMsg('ok', 'ok');
-    })
-    .catch(function(){ showMsg('err', 'err'); })
-    .then(function(){ btn.disabled = false; });
+  // Envio seguro via WhatsApp: evita servidor externo e cumpre LGPD
+  // (o tradutor escolhe o que enviar; nada sai da página antes disso).
+  var get = function(id){ var el = form.querySelector('#'+id); return el ? (el.value || '').trim() : ''; };
+  var tipos = Array.prototype.filter.call(form.querySelectorAll('input[name="tipo"]:checked'), function(x){return x;})
+                   .map(function(x){ return x.value; }).join(', ');
+  var ar = isAr();
+  var lines = ar ? [
+    'مرحبًا! أرغب في التسجيل كمترجم شريك.',
+    'الاسم: ' + get('f-nome'),
+    'البريد الإلكتروني: ' + get('f-email'),
+    'الهاتف: ' + get('f-tel'),
+    'CPF/CNPJ: ' + get('f-doc'),
+    'رقم القيد: ' + get('f-matric'),
+    'الرمز البريدي: ' + get('f-cep'),
+    'نوع الترجمة: ' + tipos,
+    'ملاحظات: ' + get('f-obs')
+  ] : [
+    'Olá! Quero me cadastrar como tradutor parceiro.',
+    'Nome: ' + get('f-nome'),
+    'E-mail: ' + get('f-email'),
+    'Telefone: ' + get('f-tel'),
+    'CPF/CNPJ: ' + get('f-doc'),
+    'Matrícula: ' + get('f-matric'),
+    'CEP: ' + get('f-cep'),
+    'Tipo de tradução: ' + tipos,
+    'Observações: ' + get('f-obs')
+  ];
+  var msg = lines.filter(function(l){ return l && !/:\s*$/.test(l); }).join('\n');
+  var url = 'https://wa.me/5541992112999?text=' + encodeURIComponent(msg);
+  window.open(url, '_blank', 'noopener');
+  showMsg('ok', 'ok');
 });
 </script>
 
