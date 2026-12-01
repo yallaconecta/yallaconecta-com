@@ -1,27 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yallaconecta.com/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://yallaconecta.com/ar/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://yallaconecta.com/a-ponte.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://yallaconecta.com/artigos.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/tradutor-arabe-portugues.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/traducao-juramentada-certificada-simples.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/apostilamento-antes-ou-depois-de-traduzir.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/revalidar-diploma-universitario-arabe-no-brasil.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/traduzir-certidao-de-nascimento-siria-libano-egito.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/abrir-empresa-no-brasil-sendo-estrangeiro-arabe.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-1.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-2.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-3.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-4.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-5.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/artigos/artigo-6.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yallaconecta.com/portal-tradutor.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home -->
   <url>
-    <loc>https://yallaconecta.com/landing.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://yallaconecta.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/"/>
   </url>
+  <url>
+    <loc>https://yallaconecta.com/ar/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/"/>
+  </url>
+
+  <!-- Páginas de serviço -->
+  <url><loc>https://yallaconecta.com/traducao-juramentada-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/ar/traducao-juramentada-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/traducao-certificada-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/ar/traducao-certificada-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/traducao-arabe-exportacao.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/ar/traducao-arabe-exportacao.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/interpretacao-arabe-portugues.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/interpretacao-arabe-portugues.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Cidades -->
+  <url><loc>https://yallaconecta.com/tradutor-juramentado-arabe-curitiba.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tradutor-juramentado-arabe-curitiba.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/tradutor-juramentado-arabe-sao-paulo.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tradutor-juramentado-arabe-sao-paulo.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/tradutor-juramentado-arabe-joinville.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tradutor-juramentado-arabe-joinville.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/tradutor-juramentado-arabe-itapoa.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tradutor-juramentado-arabe-itapoa.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/traducao-arabe-sao-paulo.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tarjama-sao-paulo.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Consulados -->
+  <url><loc>https://yallaconecta.com/traducao-para-consulados-arabes.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yallaconecta.com/ar/tarjama-qunsuliya.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Guias práticos (GEO/SEO) -->
+  <url><loc>https://yallaconecta.com/tradutor-arabe-portugues.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yallaconecta.com/traducao-juramentada-certificada-simples.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yallaconecta.com/apostilamento-antes-ou-depois-de-traduzir.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yallaconecta.com/revalidar-diploma-universitario-arabe-no-brasil.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yallaconecta.com/traduzir-certidao-de-nascimento-siria-libano-egito.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://yallaconecta.com/abrir-empresa-no-brasil-sendo-estrangeiro-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Portal e artigos -->
+  <url><loc>https://yallaconecta.com/portal-tradutor.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos.html</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-1.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-2.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-3.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-4.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-5.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://yallaconecta.com/artigos/artigo-6.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
 </urlset>
