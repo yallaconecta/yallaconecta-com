@@ -30,7 +30,7 @@
 :root{
   --petrol:#1A1A1A; --petrol-2:#101010; --teal:#CC1414; --gold:#CC1414; --gold-deep:#8A1111;
   --sand:#F7F5F3; --paper:#FFFFFF; --ink:#1A1A1A; --muted:#5B5351; --hair:#E5E0DD;
-  --wa:#CC1414; --red:#CC1414;
+  --wa:#25D366; --red:#CC1414;
   --f-disp:'Cormorant Garamond',Georgia,serif;
   --f-body:'Inter',system-ui,-apple-system,sans-serif;
   --f-ar:'Cairo',system-ui,sans-serif;
@@ -89,7 +89,7 @@ html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .topbar .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(250,247,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
-.logo img{width:clamp(168px,19vw,200px);height:clamp(136px,15vw,160px);object-fit:contain;object-position:center;display:block;background:#fff;border-radius:3px}
+.logo img{width:clamp(168px,19vw,200px);height:clamp(136px,15vw,160px);object-fit:contain;object-position:center;display:block;background:#fff;border-radius:6px;border:1px solid var(--hair);box-shadow:0 2px 8px rgba(26,26,26,.06);padding:4px}
 nav.main{display:flex;gap:24px;font-size:14.5px;font-weight:500}
 nav.main a{text-decoration:none;color:var(--petrol);opacity:.8;padding-bottom:2px;border-bottom:1px solid transparent}
 nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
@@ -195,13 +195,21 @@ footer li{margin-bottom:9px}
 .order-status{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:8px 12px;border:1px solid rgba(255,255,255,.24);border-radius:999px;color:#F5EDD8;font-size:14px;font-weight:600}
 .order-status-dot{width:9px;height:9px;border-radius:50%;background:#56D38A;box-shadow:0 0 0 4px rgba(86,211,138,.16)}
 .order-status[data-state="closed"] .order-status-dot{background:#F1DCDD;box-shadow:0 0 0 4px rgba(210,180,104,.16)}
-@media(max-width:640px){.logo img{width:142px;height:142px}}
+@media(max-width:640px){.logo img{width:142px;height:142px;padding:3px}}
 
 .partner-companies{padding-block:clamp(48px,7vw,76px);background:var(--paper);border-block:1px solid var(--hair)}
 .partner-companies h2{margin:0 0 10px;color:var(--ink);font:600 clamp(30px,4vw,44px)/1.08 var(--f-disp)}
 .partner-companies .partner-intro{max-width:60ch;color:var(--muted);margin:0 0 26px}
 .partner-logos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;align-items:center}
-.partner-logo-card{min-height:110px;display:grid;place-items:center;padding:20px 16px;border:1px solid var(--hair);background:#fff;border-radius:4px;transition:border-color .2s}
+.partner-logo-card{min-height:110px;display:grid;place-items:center;padding:20px 16px;border:1px solid var(--hair);background:#fff;border-radius:4px;transition:border-color .2s,transform .3s,box-shadow .3s;opacity:0;animation:partner-fade-in .7s ease forwards}
+.partner-logo-card:nth-child(1){animation-delay:.05s}
+.partner-logo-card:nth-child(2){animation-delay:.18s}
+.partner-logo-card:nth-child(3){animation-delay:.31s}
+.partner-logo-card:nth-child(4){animation-delay:.44s}
+.partner-logo-card:nth-child(5){animation-delay:.57s}
+@keyframes partner-fade-in{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+.partner-logo-card:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 10px 30px rgba(26,26,26,.1)}
+@media(prefers-reduced-motion:reduce){.partner-logo-card{opacity:1;animation:none;transition:none}.partner-logo-card:hover{transform:none}}
 .partner-logo-card:hover{border-color:var(--gold)}
 .partner-logo-card img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;filter:none}
 @media(max-width:880px){.partner-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -227,6 +235,7 @@ footer li{margin-bottom:9px}
     <a href="#rotulos" data-pt="Rótulos" data-ar="الملصقات">Rótulos</a>
 
     <a href="#parceiros" data-pt="Parcerias" data-ar="الشراكات">Parcerias</a>
+    <a href="#cta-tradutor" data-pt="Tradutores" data-ar="مترجمون">Tradutores</a>
     <a href="#contato" data-pt="Contato" data-ar="تواصل">Contato</a>
   </nav>
   <div class="hactions">
@@ -269,14 +278,14 @@ footer li{margin-bottom:9px}
   <div class="reveal" style="margin-bottom:44px">
     <div class="rule"></div>
     <div class="eyebrow" data-pt="Onde atuamos" data-ar="أين نعمل">Onde atuamos</div>
-    <h2 class="narrow" data-pt="Tradução juramentada árabe-português, com atendimento remoto no Brasil e no exterior." data-ar="ترجمة محلفة بين العربية والبرتغالية، بخدمة عن بُعد في البرازيل وخارجها.">Tradução juramentada árabe-português, com atendimento remoto no Brasil e no exterior.</h2>
-    <p class="lead" data-pt="A tradução juramentada é realizada e assinada por Tradutor Público parceiro. Também oferecemos traduções certificadas e simples." data-ar="ترجمة محلّفة في الاتجاهين بين العربية والبرتغالية، ينفّذها مترجمون محلّفون شركاء ومتخصصون.">A tradução juramentada é realizada e assinada por Tradutor Público parceiro. Também oferecemos traduções certificadas e simples.</p>
+    <h2 class="narrow" data-pt="Atendemos o Brasil inteiro e o mundo árabe." data-ar="نخدم كامل البرازيل والعالم العربي.">Atendemos o Brasil inteiro e o mundo árabe.</h2>
+    <p class="lead" data-pt="Tradução remota para qualquer estado do Brasil — São Paulo, Curitiba, Rio de Janeiro, Minas Gerais, Paraná, Santa Catarina, Rio Grande do Sul, Bahia, Pernambuco, Ceará, Distrito Federal — e para os 22 países da Liga Árabe. A tradução juramentada é assinada por Tradutor Público parceiro. Oferecemos também traduções certificadas e simples." data-ar="ترجمة عن بُعد لأي ولاية في البرازيل - ساو باولو، كوريتيبا، ريو دي جانيرو، ميناس جيرايس، بارانا، سانتا كاتارينا، ريو جراندي دو سول، باهيا، بيرنامبوكو، سيارا، المقاطعة الاتحادية - و22 دولة في الجامعة العربية. الترجمة المحلّفة يوقّعها مترجم محلف شريك. نقدم كذلك ترجمات معتمدة وبسيطة.">Tradução remota para qualquer estado do Brasil e para os 22 países da Liga Árabe. A tradução juramentada é assinada por Tradutor Público parceiro. Oferecemos também traduções certificadas e simples.</p>
   </div>
   <div class="grid g3 reveal">
-    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Curitiba" data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في كوريتيبا">Tradução juramentada árabe-português para Curitiba</h3><p data-pt="Atendimento remoto para Curitiba e região (PR), com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان كوريتيبا والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Curitiba e região (PR), com envio de documentos por foto ou PDF.</p></div>
-    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Itapoá" data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في إيتابوا">Tradução juramentada árabe-português para Itapoá</h3><p data-pt="Atendimento remoto para Itapoá (SC) e região, com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان إيتابوا والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Itapoá (SC) e região, com envio de documentos por foto ou PDF.</p></div>
-    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Joinville" data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في جوينفيل">Tradução juramentada árabe-português para Joinville</h3><p data-pt="Atendimento remoto para Joinville (SC) e região, com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان جوينفيل والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Joinville (SC) e região, com envio de documentos por foto ou PDF.</p></div>
-    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para São Paulo" data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في ساو باولو">Tradução juramentada árabe-português para São Paulo</h3><p data-pt="Atendimento remoto para São Paulo (SP), com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان ساو باولو، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para São Paulo (SP), com envio de documentos por foto ou PDF.</p></div>
+    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Curitiba." data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في كوريتيبا">Tradução juramentada árabe-português para Curitiba.</h3><p data-pt="Atendimento remoto para Curitiba e região (PR), com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان كوريتيبا والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Curitiba e região (PR), com envio de documentos por foto ou PDF.</p></div>
+    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Itapoá." data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في إيتابوا">Tradução juramentada árabe-português para Itapoá.</h3><p data-pt="Atendimento remoto para Itapoá (SC) e região, com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان إيتابوا والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Itapoá (SC) e região, com envio de documentos por foto ou PDF.</p></div>
+    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para Joinville." data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في جوينفيل">Tradução juramentada árabe-português para Joinville.</h3><p data-pt="Atendimento remoto para Joinville (SC) e região, com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان جوينفيل والمنطقة، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para Joinville (SC) e região, com envio de documentos por foto ou PDF.</p></div>
+    <div class="card"><h3 data-pt="Tradução juramentada árabe-português para São Paulo." data-ar="ترجمة محلفة عربية برتغالية لمن يحتاجها في ساو باولو">Tradução juramentada árabe-português para São Paulo.</h3><p data-pt="Atendimento remoto para São Paulo (SP), com envio de documentos por foto ou PDF." data-ar="خدمة عن بُعد لسكان ساو باولو، مع إرسال المستندات صورة أو ملف PDF.">Atendimento remoto para São Paulo (SP), com envio de documentos por foto ou PDF.</p></div>
   </div>
 </div></section>
 <section id="pontes" class="sec-paper"><div class="wrap">
@@ -395,7 +404,7 @@ footer li{margin-bottom:9px}
     <h2 class="narrow" data-pt="Da primeira mensagem à entrega, tudo pode ser feito à distância." data-ar="من الطلب الأول حتى التسليم عن بُعد.">Da primeira mensagem à entrega, tudo pode ser feito à distância.</h2>
   </div>
   <div class="grid g3 num reveal" style="margin-top:44px">
-    <div class="card"><h3 data-pt="Você envia a foto" data-ar="أرسل الصورة">Você envia a foto</h3><p data-pt="Envie pelo WhatsApp uma foto legível dos dois lados do documento ou um arquivo PDF. O original fica com você." data-ar="أرسل عبر واتساب صورة واضحة لوجهي المستند أو ملف PDF. لا تحتاج إلى ماسح ضوئي، ويظل الأصل معك.">Foto nítida ou PDF legível pelo WhatsApp ou e-mail.</p></div>
+    <div class="card"><h3 data-pt="Você envia a foto" data-ar="أرسل الصورة">Você envia a foto</h3><p data-pt="Envie uma foto legível dos dois lados do documento ou um PDF. O original fica com você." data-ar="أرسل صورة واضحة لوجهي المستند أو ملف PDF. يظل الأصل معك.">Envie uma foto legível dos dois lados do documento ou um PDF. O original fica com você.</p><p style="margin-top:14px;display:flex;flex-direction:column;gap:6px;font-size:14.5px"><a href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="color:var(--gold-deep);font-weight:600;text-decoration:none">WhatsApp +55 41 99211-2999</a><a href="mailto:info@yallaconecta.com" style="color:var(--gold-deep);font-weight:600;text-decoration:none">info@yallaconecta.com</a></p></div>
     <div class="card"><h3 data-pt="Conferimos a exigência" data-ar="دعنا نتحقّق لك">Conferimos a exigência</h3><p data-pt="Dizemos qual tipo de tradução o seu órgão aceita, se precisa de apostilamento e em que ordem fazer cada etapa." data-ar="نخبرك بنوع الترجمة التي تقبلها جهتك، وهل تحتاج تصديق (أبوستيل)، وبأي ترتيب تُنجز كل خطوة حتى لا تدور من دائرة لدائرة.">Qual tipo o órgão aceita, se precisa de apostilamento e em que ordem.</p></div>
     <div class="card"><h3 data-pt="Orçamento por escrito" data-ar="السعر والمدة مكتوبان قبل بدء العمل">Orçamento por escrito</h3><p data-pt="Enviamos o preço por lauda e o prazo antes de começar. O orçamento registra o que está incluído no serviço." data-ar="نرسل السعر والمدة ونطاق العمل كتابةً قبل البدء، ويحدّد عرض السعر ما يتضمنه الخدمة.">Valor, prazo e escopo definidos antes de começar.</p></div>
     <div class="card"><h3 data-pt="Tradução e revisão" data-ar="الترجمة والمراجعة">Tradução e revisão</h3><p data-pt="Conferimos nomes, datas e números com o passaporte ou o RNM para evitar divergências no documento." data-ar="نراجع الأسماء والتواريخ والأرقام بمقارنتها مع جواز السفر أو بطاقة الإقامة.">Revisão nome por nome, data por data, número por número.</p></div>
@@ -450,9 +459,13 @@ footer li{margin-bottom:9px}
   <div class="reveal" style="max-width:720px;margin:0 auto;text-align:center">
     <div class="rule" style="margin:0 auto 18px"></div>
     <div class="eyebrow" data-pt="Em breve" data-ar="قريبًا">Em breve</div>
-    <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:16px" data-pt="Português para Refugiados e Migrantes" data-ar="البرتغالية للاجئين والمهاجرين">Português para Refugiados e Migrantes</h2>
+    <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:16px" data-pt="Português para refugiados e migrantes" data-ar="البرتغالية للاجئين والمهاجرين">Português para refugiados e migrantes</h2>
     <p style="color:#D4CECB;font-size:1.05rem;line-height:1.75;max-width:560px;margin:0 auto 20px" data-pt="Um livro de aprendizado de português pensado para quem chega ao Brasil sem o idioma - com contextos reais, comparacoes com o arabe e suporte cultural para a vida no pais." data-ar="كتاب لتعلم البرتغالية صُمِّم لمن يصل إلى البرازيل دون معرفة باللغة - بسياقات حقيقية، ومقارنات مع العربية، ودعم ثقافي للحياة في البلاد.">Um livro de aprendizado de português pensado para quem chega ao Brasil sem o idioma, com contextos reais, comparações com o árabe e apoio cultural para a vida no país.</p>
-    <span style="display:inline-block;border:1px solid rgba(204,20,20,.6);color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:6px 18px;border-radius:3px" data-pt="Em breve" data-ar="قريبًا">Em breve</span>
+    <span style="display:inline-block;border:1px solid rgba(204,20,20,.6);color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:6px 18px;border-radius:3px" data-pt="Livro em preparação" data-ar="كتاب قيد الإعداد">Livro em preparação</span>
+    <p style="margin-top:28px;color:#D4CECB;font-size:.95rem" data-pt="Quer se aprofundar agora? Veja também:" data-ar="تريد التعمّق الآن؟ انظر أيضًا:">Quer se aprofundar agora? Veja também:</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:12px">
+      <a href="https://yallafalararabe.github.io" target="_blank" rel="noopener" class="btn btn-ghost" style="font-size:13.5px"><span data-pt="Yalla Falar Árabe (curso online)" data-ar="يلا فلار أرابي (دورة بالعربية)">Yalla Falar Árabe (curso online)</span></a>
+    </div>
   </div>
 </div></section>
 
@@ -463,12 +476,12 @@ footer li{margin-bottom:9px}
     <h2 class="narrow" data-pt="Guias de tradução árabe-português para resolver o seu documento." data-ar="أدلة الترجمة بين العربية والبرتغالية لإنجاز مستندك.">Guias de tradução árabe-português para resolver o seu documento.</h2>
   </div>
   <div class="grid g3 reveal">
-    <div class="card"><h3><a href="tradutor-arabe-portugues.html" style="color:inherit" data-pt="Tradutor árabe-português: como escolher" data-ar="خدمات الترجمة بين العربية والبرتغالية في البرازيل">Tradutor árabe-português: como escolher</a></h3></div>
-    <div class="card"><h3><a href="traducao-juramentada-certificada-simples.html" style="color:inherit" data-pt="Juramentada, certificada ou simples? A diferença na prática" data-ar="محلّفة أم معتمدة أم بسيطة؟ الفرق في الواقع">Juramentada, certificada ou simples? A diferença na prática</a></h3></div>
+    <div class="card"><h3><a href="tradutor-arabe-portugues.html" style="color:inherit" data-pt="Como escolher um tradutor árabe-português?" data-ar="كيف تختار مترجمًا بين العربية والبرتغالية؟">Como escolher um tradutor árabe-português?</a></h3></div>
+    <div class="card"><h3><a href="traducao-juramentada-certificada-simples.html" style="color:inherit" data-pt="Juramentada, certificada ou simples? A diferença na prática." data-ar="محلّفة أم معتمدة أم بسيطة؟ الفرق في الواقع.">Juramentada, certificada ou simples? A diferença na prática.</a></h3></div>
     <div class="card"><h3><a href="apostilamento-antes-ou-depois-de-traduzir.html" style="color:inherit" data-pt="Apostila antes ou depois de traduzir?" data-ar="الأبوستيل قبل الترجمة أم بعدها؟">Apostila antes ou depois de traduzir?</a></h3></div>
-    <div class="card"><h3><a href="revalidar-diploma-universitario-arabe-no-brasil.html" style="color:inherit" data-pt="Revalidar diploma árabe no Brasil" data-ar="معادلة الشهادة الجامعية العربية في البرازيل">Revalidar diploma árabe no Brasil</a></h3></div>
-    <div class="card"><h3><a href="traduzir-certidao-de-nascimento-siria-libano-egito.html" style="color:inherit" data-pt="Certidão de nascimento síria, libanesa ou egípcia" data-ar="شهادة الميلاد السورية أو اللبنانية أو المصرية">Certidão de nascimento síria, libanesa ou egípcia</a></h3></div>
-    <div class="card"><h3><a href="abrir-empresa-no-brasil-sendo-estrangeiro-arabe.html" style="color:inherit" data-pt="Abrir empresa no Brasil sendo estrangeiro árabe" data-ar="تأسيس شركة في البرازيل للأجانب العرب">Abrir empresa no Brasil sendo estrangeiro árabe</a></h3></div>
+    <div class="card"><h3><a href="revalidar-diploma-universitario-arabe-no-brasil.html" style="color:inherit" data-pt="Revalidar diploma árabe no Brasil." data-ar="معادلة الشهادة الجامعية العربية في البرازيل.">Revalidar diploma árabe no Brasil.</a></h3></div>
+    <div class="card"><h3><a href="traduzir-certidao-de-nascimento-siria-libano-egito.html" style="color:inherit" data-pt="Como traduzir certidão de nascimento síria, libanesa ou egípcia?" data-ar="كيف تُترجم شهادة الميلاد السورية أو اللبنانية أو المصرية؟">Como traduzir certidão de nascimento síria, libanesa ou egípcia?</a></h3></div>
+    <div class="card"><h3><a href="abrir-empresa-no-brasil-sendo-estrangeiro-arabe.html" style="color:inherit" data-pt="Abrir empresa no Brasil sendo estrangeiro árabe." data-ar="تأسيس شركة في البرازيل للأجانب العرب.">Abrir empresa no Brasil sendo estrangeiro árabe.</a></h3></div>
   </div>
 </div></section>
 <section id="duvidas" class="sec-paper"><div class="wrap">
@@ -536,10 +549,21 @@ footer li{margin-bottom:9px}
   <a class="btn btn-wa reveal" href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span data-pt="Falar agora no WhatsApp" data-ar="تواصل الآن على واتساب">Falar agora no WhatsApp</span></a>
 </div></section>
 
+
+<section class="sec-dark" id="cta-tradutor" style="padding-block:clamp(56px,7vw,80px)"><div class="wrap">
+  <div class="reveal" style="max-width:720px;margin:0 auto;text-align:center">
+    <div class="rule" style="margin:0 auto 18px"></div>
+    <div class="eyebrow" data-pt="Rede de tradutores parceiros" data-ar="شبكة المترجمين الشركاء">Rede de tradutores parceiros</div>
+    <h2 style="font-size:clamp(1.8rem,3.2vw,2.6rem);margin-bottom:16px" data-pt="É Tradutor Público matriculado? Candidate-se à nossa rede." data-ar="هل أنت مترجم محلّف مسجّل؟ انضم إلى شبكتنا.">É Tradutor Público matriculado? Candidate-se à nossa rede.</h2>
+    <p style="color:#D4CECB;font-size:1.05rem;line-height:1.75;max-width:600px;margin:0 auto 24px" data-pt="Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas. Envie seu número de matrícula, Junta, idiomas de origem e destino, e a sua disponibilidade. Nós coordenamos a demanda e você assina." data-ar="نتعاون مع مترجمين محلّفين مسجّلين لدى أي مجلس تجارة في البرازيل، في جميع أزواج اللغات. أرسل رقم قيدك، اسم المجلس، لغات المصدر والهدف، وتوفّرك. نحن نتولى التنسيق وأنت توقّع الترجمة.">Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas.</p>
+    <a href="portal-tradutor.html" class="btn btn-wa"><span data-pt="Acessar portal de cadastro" data-ar="فتح بوابة التسجيل">Acessar portal de cadastro</span></a>
+  </div>
+</div></section>
+
 <footer><div class="wrap"><p style="margin:0 0 14px"><a href="ar/" lang="ar" hreflang="ar" style="color:inherit">العربية: ترجمة محلفة عربي-برتغالي</a></p>
   <div class="fgrid">
     <div>
-      <img src="logo.webp" alt="YallaConecta" style="height:140px;width:160px;object-fit:contain;object-position:center;background:#fff;padding:4px;border-radius:3px;margin-bottom:16px">
+      <img src="logo.webp" alt="YallaConecta" style="height:140px;width:160px;object-fit:contain;object-position:center;background:#fff;padding:6px;border-radius:6px;margin-bottom:16px;box-shadow:0 2px 12px rgba(0,0,0,.25)">
       <p data-pt="Tradução juramentada, certificada e técnica entre árabe e português, com atendimento remoto para pessoas e empresas." data-ar="ترجمة محلّفة ومعتمدة وفنية بين العربية والبرتغالية، للأفراد والشركات.">Tradução juramentada, certificada e técnica entre o árabe e o português.</p>
       <p><a href="https://wa.me/5541992112999" target="_blank" rel="noopener">WhatsApp +55 41 99211-2999</a><br><a href="mailto:info@yallaconecta.com">info@yallaconecta.com</a></p>
     </div>
