@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "build:article-css": "tailwindcss -c tailwind.config.cjs -i ./artigos/tailwind.css -o ./artigos/tailwind.generated.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.1"
+  }
+}
