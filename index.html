@@ -214,6 +214,10 @@ footer li{margin-bottom:9px}
 .partner-logo-card img{max-width:100%;max-height:70px;width:auto;height:auto;object-fit:contain;filter:none}
 @media(max-width:880px){.partner-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.partner-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.answer-capsule{border-inline-start:4px solid var(--gold);margin:0}
+.founder-grid{display:grid;grid-template-columns:minmax(180px,.55fr) 1fr;gap:40px;align-items:center}
+.founder-grid img{width:100%;max-width:320px;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+@media(max-width:680px){.founder-grid{grid-template-columns:1fr;gap:24px}.founder-grid img{max-width:240px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","Organization"],"@id":"https://yallaconecta.com/#org","name":"YallaConecta","description":"Tradução juramentada árabe-português realizada e assinada por Tradutor Público parceiro. Também oferecemos traduções certificadas e simples, com atendimento remoto no Brasil e no exterior.","url":"https://yallaconecta.com/","image":"https://yallaconecta.com/og.png","logo":"https://yallaconecta.com/logo.webp","email":"info@yallaconecta.com","telephone":"+55-41-99211-2999","knowsLanguage":["ar","pt","en"],"priceRange":"$$","areaServed":[{"@type":"Country","name":"Brasil"}],"sameAs":["https://yallafalararabe.github.io"],"affiliation":{"@type":"Organization","name":"Institut du Monde Arabe","url":"https://www.imarabe.org"},"award":["Certificado de Parceria Institucional com o Institut du Monde Arabe (Paris), 2024","Primeiro centro credenciado do CIMA (Certificat International de Maîtrise en Arabe) no Brasil, confirmado pelo Institut du Monde Arabe"],"subjectOf":{"@type":"Article","headline":"CIMA : maintenant au Brésil !","url":"https://www.imarabe.org/fr/magazine/cima-maintenant-au-bresil","datePublished":"2026-02-25","publisher":{"@type":"Organization","name":"Institut du Monde Arabe"}},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços de tradução árabe-português","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://yallaconecta.com/#juramentada","name":"Tradução juramentada árabe-português","serviceType":"Tradução pública com fé pública","description":"Tradução com fé pública executada por Tradutor Público e Intérprete Comercial matriculado na Junta Comercial, coordenada pela YallaConecta.","areaServed":"BR","provider":{"@id":"https://yallaconecta.com/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://yallaconecta.com/#certificada","name":"Tradução certificada árabe-português","serviceType":"Tradução com declaração de fidelidade","description":"Tradução acompanhada de declaração assinada de fidelidade ao original, executada diretamente pela YallaConecta.","provider":{"@id":"https://yallaconecta.com/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://yallaconecta.com/#rotulos","name":"Rótulos e documentação de exportação em árabe","serviceType":"Localização regulatória","description":"Adaptação de rótulos e documentação técnica às exigências de SFDA, GCC Halal, Dubai Municipality, MoIAT e ministérios da saúde do Golfo.","provider":{"@id":"https://yallaconecta.com/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://yallaconecta.com/#interpretacao","name":"Interpretação árabe-português","serviceType":"Interpretação consecutiva e de acompanhamento","provider":{"@id":"https://yallaconecta.com/#org"}}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://yallaconecta.com/#simples","name":"Tradução simples árabe-português","serviceType":"Tradução simples","description":"Tradução simples de documentos entre árabe e português.","provider":{"@id":"https://yallaconecta.com/#org"}}}]},"founder":{"@type":"Person","@id":"https://yallaconecta.com/#founder","name":"Mohamad Ayham Kanjo","jobTitle":"Founder and writer","knowsLanguage":["Arabic","Portuguese"],"worksFor":{"@id":"https://yallaconecta.com/#org"}}},{"@type":"WebSite","@id":"https://yallaconecta.com/#site","url":"https://yallaconecta.com/","name":"YallaConecta","inLanguage":["pt-BR","ar"],"publisher":{"@id":"https://yallaconecta.com/#org"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual a diferença entre tradução juramentada e certificada?","acceptedAnswer":{"@type":"Answer","text":"A tradução juramentada é feita e assinada por Tradutor Público e tem fé pública. A exigência depende do documento e do procedimento; confirme com o órgão de destino."}},{"@type":"Question","name":"Preciso enviar o documento original pelo correio?","acceptedAnswer":{"@type":"Answer","text":"Não. Foto nítida ou PDF legível, frente e verso, basta para orçar e para traduzir. O original fica com você."}},{"@type":"Question","name":"Quanto tempo leva a tradução de um documento em árabe?","acceptedAnswer":{"@type":"Answer","text":"Documentos civis simples levam de 2 a 4 dias úteis. Há opção de urgência em 24 horas, com taxa adicional."}},{"@type":"Question","name":"Posso ser atendido em árabe?","acceptedAnswer":{"@type":"Answer","text":"Sim. Nossa equipe atende em português, árabe padrão moderno e dialeto sírio-libanês."}}]}</script>
@@ -235,6 +239,7 @@ footer li{margin-bottom:9px}
     <a href="#rotulos" data-pt="Rótulos" data-ar="الملصقات">Rótulos</a>
 
     <a href="#parceiros" data-pt="Parcerias" data-ar="الشراكات">Parcerias</a>
+    <a href="#quem" data-pt="Quem conduz" data-ar="من يقود العمل">Quem conduz</a>
     <a href="#cta-tradutor" data-pt="Tradutores" data-ar="مترجمون">Tradutores</a>
     <a href="#contato" data-pt="Contato" data-ar="تواصل">Contato</a>
   </nav>
@@ -273,6 +278,16 @@ footer li{margin-bottom:9px}
 </div></section>
 
 <div class="strip" aria-label="Tipos de documentos"><div class="strip-track"><span data-pt="Certidões, Antecedentes criminais, Diplomas, Casamento, Contratos, Procurações, Rótulos SFDA, GCC Halal, Laudos médicos, Habilitação" data-ar="شهادات الأحوال المدنية، السجل العدلي، الشهادات الجامعية، عقود الزواج، العقود، الوكالات، ملصقات الهيئة السعودية، الحلال الخليجي، التقارير الطبية، رخص السياقة">Certidões, Antecedentes criminais, Diplomas, Casamento, Contratos, Procurações, Rótulos SFDA, GCC Halal</span><span aria-hidden="true">Certidões, Antecedentes criminais, Diplomas, Casamento, Contratos, Procurações, Rótulos SFDA, GCC Halal</span></div></div>
+
+<section class="sec-paper" aria-labelledby="answer-title" style="padding-block:32px">
+  <div class="wrap narrow">
+    <div class="card answer-capsule">
+      <div class="eyebrow" data-pt="Resposta direta" data-ar="إجابة مباشرة">Resposta direta</div>
+      <h2 id="answer-title" style="font-size:clamp(25px,3vw,34px)" data-pt="O que a YallaConecta faz?" data-ar="ما خدمات يلا كونيكتا؟">O que a YallaConecta faz?</h2>
+      <p style="margin:12px 0 0" data-pt="A YallaConecta coordena traduções juramentadas árabe-português assinadas por Tradutores Públicos parceiros e também realiza traduções certificadas e simples." data-ar="تنسّق يلا كونيكتا ترجمات محلّفة بين العربية والبرتغالية يوقّعها مترجمون محلّفون شركاء، كما تنفّذ ترجمات معتمدة وبسيطة.">A YallaConecta coordena traduções juramentadas árabe-português assinadas por Tradutores Públicos parceiros e também realiza traduções certificadas e simples.</p>
+    </div>
+  </div>
+</section>
 
 <section id="cidades" class="sec-paper"><div class="wrap">
   <div class="reveal" style="margin-bottom:44px">
@@ -504,6 +519,19 @@ footer li{margin-bottom:9px}
 </div></section>
 
 <section class="partner-companies" id="parceiros" aria-labelledby="partners-title"><div class="wrap"><h2 id="partners-title" data-pt="Empresas parceiras" data-ar="الشركات الشريكة">Empresas parceiras</h2><p class="partner-intro" data-pt="Empresas dos setores farmacêutico, alimentício e de trading que trabalham com a YallaConecta em tradução, rótulos e documentação para o mercado árabe." data-ar="شركات من قطاعات الأدوية والأغذية والتجارة تتعاون مع يلا كونيكتا في الترجمة وملصقات المنتجات والمستندات للسوق العربية.">Empresas dos setores farmacêutico, alimentício e de trading que trabalham com a YallaConecta em tradução, rótulos e documentação para o mercado árabe.</p><div class="partner-logos"><div class="partner-logo-card"><img src="assets/parceiros/gstar.png" alt="GStar Trading" loading="lazy" width="140" height="70"></div><div class="partner-logo-card"><img src="assets/parceiros/ems.png" alt="EMS" loading="lazy" width="120" height="70"></div><div class="partner-logo-card"><img src="assets/parceiros/elfa.png" alt="Grupo Elfa" loading="lazy" width="140" height="70"></div><div class="partner-logo-card"><img src="assets/parceiros/descarpack.jpg" alt="Descarpack" loading="lazy" width="120" height="70"></div><div class="partner-logo-card"><img src="assets/parceiros/crioulo.png" alt="Crioulo" loading="lazy" width="140" height="60"></div></div></div></section>
+<section class="sec-paper" id="quem" aria-labelledby="founder-title">
+  <div class="wrap founder-grid">
+    <img src="assets/mohamad-ayham-kanjo.webp" alt="Mohamad Ayham Kanjo sentado à mesa de trabalho" width="760" height="957" loading="lazy">
+    <div>
+      <div class="rule"></div>
+      <div class="eyebrow" data-pt="Quem conduz" data-ar="من يقود العمل">Quem conduz</div>
+      <h2 id="founder-title" data-pt="Mohamad Ayham Kanjo" data-ar="محمد أيهم كنّجو">Mohamad Ayham Kanjo</h2>
+      <p class="lead" style="margin-top:16px" data-pt="Tradutor, professor de árabe e pesquisador. Nascido falando árabe sírio, formou-se em Administração pela Universidade Federal do Paraná (UFPR) e dirige a YallaConecta." data-ar="مترجم ومدرّس للغة العربية وباحث. نشأ متحدثًا بالعربية السورية، وتخرّج في إدارة الأعمال من الجامعة الفيدرالية في بارانا (UFPR)، ويدير يلا كونيكتا.">Tradutor, professor de árabe e pesquisador. Nascido falando árabe sírio, formou-se em Administração pela Universidade Federal do Paraná (UFPR) e dirige a YallaConecta.</p>
+      <p data-pt="Na YallaConecta, ele coordena o atendimento; as traduções juramentadas são realizadas e assinadas por Tradutores Públicos parceiros." data-ar="في يلا كونيكتا، ينسّق متابعة الطلبات؛ أما الترجمات المحلّفة فينجزها ويوقّعها مترجمون محلّفون شركاء.">Na YallaConecta, ele coordena o atendimento; as traduções juramentadas são realizadas e assinadas por Tradutores Públicos parceiros.</p>
+      <a class="btn btn-ghost" href="sobre/" data-pt="Conheça a trajetória" data-ar="تعرّف على المسيرة">Conheça a trajetória</a>
+    </div>
+  </div>
+</section>
 <section id="contato"><div class="wrap">
   <div class="hero-grid">
     <div class="reveal">
@@ -580,7 +608,7 @@ footer li{margin-bottom:9px}
       <ul>
         <li><a href="#pontes" data-pt="Duas pontes" data-ar="جسران">Duas pontes</a></li>
         <li><a href="#como" data-pt="Como funciona" data-ar="كيف نعمل">Como funciona</a></li>
-        <li></li>
+        <li><a href="sobre/" data-pt="Quem conduz" data-ar="من يقود العمل">Quem conduz</a></li>
         <li><a href="#validade" data-pt="Validade oficial" data-ar="الاعتراف الرسمي">Validade oficial</a></li>
         <li><a href="portal-tradutor.html" data-pt="Seja tradutor parceiro" data-ar="كن مترجمًا شريكًا">Seja tradutor parceiro</a></li>
         <li><a href="#duvidas" data-pt="Dúvidas frequentes" data-ar="أسئلة شائعة">Dúvidas frequentes</a></li>
