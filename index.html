@@ -77,8 +77,10 @@ html:not([dir="rtl"]) .bridge-label{display:none}
 .sec-paper{background:var(--paper)}
 .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:2px;font-weight:600;text-decoration:none;font-family:var(--f-body);font-size:15.5px;letter-spacing:.01em;border:1px solid transparent;cursor:pointer;transition:.2s}
 html[dir="rtl"] .btn{font-family:var(--f-ar)}
-.btn-wa{background:var(--wa);color:#fff}
+.btn-wa{background:var(--wa);color:#06301A}
 .btn-wa:hover{filter:brightness(1.06)}
+.btn-partner{background:var(--red);border-color:var(--red);color:#fff}
+.btn-partner:hover{background:#A61016;border-color:#A61016;transform:translateY(-2px);box-shadow:0 10px 24px rgba(204,20,20,.25)}
 .btn-dark{background:var(--petrol);color:#fff}
 .btn-dark:hover{background:var(--petrol-2)}
 .btn-ghost{border-color:var(--hair);background:transparent;color:var(--petrol)}
@@ -555,7 +557,7 @@ footer li{margin-bottom:9px}
     <div class="eyebrow" data-pt="Rede de tradutores parceiros" data-ar="شبكة المترجمين الشركاء">Rede de tradutores parceiros</div>
     <h2 style="font-size:clamp(1.8rem,3.2vw,2.6rem);margin-bottom:16px" data-pt="É Tradutor Público matriculado? Candidate-se à nossa rede." data-ar="هل أنت مترجم محلّف مسجّل؟ انضم إلى شبكتنا.">É Tradutor Público matriculado? Candidate-se à nossa rede.</h2>
     <p style="color:#D4CECB;font-size:1.05rem;line-height:1.75;max-width:600px;margin:0 auto 24px" data-pt="Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas. Envie seu número de matrícula, Junta, idiomas de origem e destino, e a sua disponibilidade. Nós coordenamos a demanda e você assina." data-ar="نتعاون مع مترجمين محلّفين مسجّلين لدى أي مجلس تجارة في البرازيل، في جميع أزواج اللغات. أرسل رقم قيدك، اسم المجلس، لغات المصدر والهدف، وتوفّرك. نحن نتولى التنسيق وأنت توقّع الترجمة.">Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas.</p>
-    <a href="portal-tradutor.html" class="btn btn-wa"><span data-pt="Acessar portal de cadastro" data-ar="فتح بوابة التسجيل">Acessar portal de cadastro</span></a>
+    <a href="portal-tradutor.html" class="btn btn-partner"><span data-pt="Acessar portal de cadastro" data-ar="فتح بوابة التسجيل">Acessar portal de cadastro</span></a>
   </div>
 </div></section>
 
@@ -648,6 +650,7 @@ function sendWa(ev){
   var saved=null; try{ saved = localStorage.getItem('yc-lang'); }catch(e){}
   if(!saved){ saved = (navigator.language||'').slice(0,2)==='ar' ? 'ar' : 'pt'; }
   if(saved==='ar') setLang('ar');
+  document.querySelectorAll('section').forEach(function(el){ el.classList.add('reveal'); });
   if('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(es){
       es.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } });

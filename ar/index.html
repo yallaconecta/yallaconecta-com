@@ -31,7 +31,7 @@
 :root{
   --petrol:#1A1A1A; --petrol-2:#101010; --teal:#CC1414; --gold:#CC1414; --gold-deep:#8A1111;
   --sand:#F7F5F3; --paper:#FFFFFF; --ink:#1A1A1A; --muted:#5B5351; --hair:#E5E0DD;
-  --wa:#CC1414; --red:#CC1414;
+  --wa:#25D366; --red:#CC1414;
   --f-disp:'Cormorant Garamond',Georgia,serif;
   --f-body:'Inter',system-ui,-apple-system,sans-serif;
   --f-ar:'Cairo',system-ui,sans-serif;
@@ -80,6 +80,8 @@ html:not([dir="rtl"]) .bridge-label{display:none}
 html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .btn-wa{background:var(--wa);color:#06301A}
 .btn-wa:hover{filter:brightness(1.06)}
+.btn-partner{background:var(--red);border-color:var(--red);color:#fff}
+.btn-partner:hover{background:#A61016;border-color:#A61016;transform:translateY(-2px);box-shadow:0 10px 24px rgba(204,20,20,.25)}
 .btn-dark{background:var(--petrol);color:#fff}
 .btn-dark:hover{background:var(--petrol-2)}
 .btn-ghost{border-color:var(--hair);background:transparent;color:var(--petrol)}
@@ -495,7 +497,7 @@ html[dir="rtl"] .grupo-pt{display:none}
 </div>
 </div>
 </div>
-<div class="reveal" style="margin-top:30px"><a class="btn btn-ghost" href="../portal-tradutor.html"><span data-ar="أنا مترجم محلّف: أريد أن أكون شريكًا" data-pt="Sou tradutor juramentado: quero ser parceiro">أنا مترجم محلّف: أريد أن أكون شريكًا</span></a></div>
+<div class="reveal" style="margin-top:30px"><a class="btn btn-partner" href="../portal-tradutor.html"><span data-ar="أنا مترجم محلّف: أريد أن أكون شريكًا" data-pt="Sou tradutor juramentado: quero ser parceiro">أنا مترجم محلّف: أريد أن أكون شريكًا</span></a></div>
 </div></section><section class="sec-paper" id="cidades"><div class="wrap">
 <div class="reveal" style="margin-bottom:44px">
 <div class="rule"></div>
@@ -673,6 +675,7 @@ function sendWa(ev){
 (function(){
   var saved='ar';
   if(!saved){ saved = (navigator.language||'').slice(0,2)==='ar' ? 'ar' : 'pt'; }
+  document.querySelectorAll('section').forEach(function(el){ el.classList.add('reveal'); });
   
   if('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(es){
