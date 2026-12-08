@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light;
+  --ink: #13201e;
+  --muted: #52635f;
+  --petrol: #0a3a3c;
+  --red: #7c2d3a;
+  --red-dark: #63232d;
+  --rose: #f7e9e9;
+  --rose-border: #d7aaad;
+  --gold: #c99a2e;
+  --paper: #fffafa;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--rose); line-height: 1.7; }
+a { color: var(--red-dark); }
+.site-header, main, .site-footer { width: min(100% - 40px, 920px); margin-inline: auto; }
+.site-header { width: 100%; padding: 20px max(20px, calc((100% - 920px) / 2)); border-bottom: 0; background: var(--red); }
+.site-header a { color: #fff; font-weight: 700; text-decoration: none; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; font-size: .92rem; }
+main { padding-block: clamp(42px, 8vw, 88px); }
+.eyebrow { color: var(--red-dark); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2 { color: var(--red-dark); line-height: 1.18; }
+h1 { max-width: 760px; margin: 12px 0 20px; font-family: Georgia, serif; font-size: clamp(2.2rem, 6vw, 4rem); }
+h2 { margin-top: 42px; font-family: Georgia, serif; font-size: clamp(1.5rem, 3vw, 2rem); }
+.answer { max-width: 760px; font-size: 1.15rem; }
+.panel { margin-top: 30px; padding: 26px; border: 1px solid var(--rose-border); border-inline-start: 5px solid var(--red); border-radius: 8px; background: #fff4f4; }
+.panel h2 { margin-top: 0; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 10px 18px; border: 1px solid var(--red); border-radius: 5px; background: var(--red); color: #fff; font-weight: 700; text-decoration: none; }
+.button:hover { background: var(--red-dark); border-color: var(--red-dark); }
+.button.secondary { border: 1px solid var(--red); background: #fff; color: var(--red-dark); }
+.button.secondary:hover { background: #f2dddd; }
+.faq { padding: 18px 0; border-top: 1px solid var(--rose-border); }
+.faq h3 { margin: 0 0 6px; font-size: 1rem; }
+.faq p { margin: 0; color: var(--muted); }
+.site-footer { padding-block: 26px; border-top: 4px solid #c7868b; background: var(--red-dark); color: #fff; font-size: .9rem; }
+.site-footer a { color: #fff; }
+.whatsapp-float { position: fixed; z-index: 10; inset-inline-end: 20px; bottom: max(20px, env(safe-area-inset-bottom)); display: inline-flex; min-height: 52px; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 28px; background: #25d366; color: #06301a; font-weight: 700; text-decoration: none; box-shadow: 0 4px 16px #0003; }
+.whatsapp-float:focus-visible, a:focus-visible { outline: 3px solid #c99a2e; outline-offset: 3px; }
+@media (max-width: 520px) {
+  .site-header { padding-inline: 14px; }
+  main, .site-footer { width: min(100% - 28px, 920px); }
+  .whatsapp-float { width: 52px; height: 52px; justify-content: center; padding: 0; font-size: 0; }
+  .whatsapp-float::after { content: "WA"; font-size: .85rem; }
+}

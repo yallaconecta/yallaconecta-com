@@ -5,7 +5,7 @@
   <!-- Home -->
   <url>
     <loc>https://yallaconecta.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://yallaconecta.com/ar/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/"/>
@@ -29,6 +29,7 @@
   <url><loc>https://yallaconecta.com/ar/traducao-certificada-arabe.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yallaconecta.com/traducao-arabe-exportacao.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yallaconecta.com/ar/traducao-arabe-exportacao.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yallaconecta.com/localizacao-site-arabe/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yallaconecta.com/interpretacao-arabe-portugues.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yallaconecta.com/ar/interpretacao-arabe-portugues.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
