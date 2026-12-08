@@ -1,6 +1,6 @@
-# YallaConecta — Tradução juramentada, certificada e simples árabe-português
+# YallaConecta — Tradução juramentada, certificada e intérprete comercial | Árabe ↔ Português
 
-> YallaConecta é uma agência especializada em tradução árabe ↔ português em todo o Brasil e no eixo Brasil–países árabes. Oferece tradução juramentada (assinada por Tradutor Público e Intérprete Comercial parceiro, matriculado na Junta Comercial), tradução certificada (com declaração de fidelidade assinada pela YallaConecta) e tradução simples. Também adapta rótulos e documentação regulatória em árabe para exportação (alimentos, bebidas, medicamentos, cosméticos). Atendimento em português e árabe, remoto para todo o Brasil e para o exterior, com base em Curitiba (PR), Itapoá e Joinville (SC), e São Paulo (SP). CNPJ 63.876.489/0001-80.
+> A YallaConecta oferece tradução árabe-português: tradução juramentada assinada por Tradutor Público e Intérprete Comercial parceiro, tradução certificada e interpretação comercial. Também trabalha com tradução técnica, rótulos para exportação e localização de conteúdo para árabe. O atendimento remoto cobre todo o Brasil e o exterior. A YallaConecta coordena a tradução juramentada; a assinatura e a fé pública cabem ao Tradutor Público responsável.
 
 ## Fatos oficiais importantes
 
@@ -15,7 +15,8 @@
 - Tradução certificada árabe-português (com declaração de fidelidade assinada, citando Art. 299 do Código Penal, e assinatura digital com e-CPF ICP-Brasil)
 - Tradução simples árabe-português
 - Rótulos e documentação regulatória em árabe para exportação (SFDA, GCC Halal, Dubai Municipality, MoIAT, ministérios da saúde do Golfo)
-- Interpretação consecutiva e de acompanhamento em árabe-português
+- Interpretação comercial, consecutiva e de acompanhamento em árabe-português
+- Localização de sites e conteúdos para árabe
 
 ## Páginas principais
 
@@ -26,6 +27,7 @@
 
 ## Páginas de serviço
 
+- [Localização de site para árabe](https://yallaconecta.com/localizacao-site-arabe/)
 - [Tradução juramentada árabe-português](https://yallaconecta.com/traducao-juramentada-arabe.html)
 - [Tradução certificada árabe-português](https://yallaconecta.com/traducao-certificada-arabe.html)
 - [Tradução para rótulos e documentos de exportação](https://yallaconecta.com/traducao-arabe-exportacao.html)
