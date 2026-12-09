@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Seja tradutor parceiro | Tradutor juramentado árabe | YallaConecta</title>
+<title>Portal de parcerias para tradutores públicos | YallaConecta</title>
 <meta name="description" content="Cadastre-se como tradutor juramentado parceiro da YallaConecta: tradução árabe-português e português-árabe, com clientes e formatação a cargo da agência.">
 <!-- Favicon: monograma YC em petrol + dourado (nao depende de arquivo externo) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%274%27%20fill%3D%27%231A1A1A%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2722%27%20text-anchor%3D%27middle%27%20fill%3D%27%23CC1414%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2715%27%20font-weight%3D%27700%27%3EYC%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1A1A1A">
 <link rel="canonical" href="https://yallaconecta.com/portal-tradutor.html">
-<meta property="og:title" content="Seja tradutor parceiro | Tradutor juramentado árabe | YallaConecta">
+<meta property="og:title" content="Portal de parcerias para tradutores públicos | YallaConecta">
 <meta property="og:description" content="Cadastre-se como tradutor juramentado parceiro da YallaConecta: tradução árabe-português e português-árabe, com clientes e formatação a cargo da agência.">
 <meta property="og:image" content="https://yallaconecta.com/og.png">
 <meta property="og:type" content="website">
@@ -86,7 +86,7 @@ html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .topbar .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(250,247,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
-.logo img{height:44px;width:auto}
+.logo{display:flex;align-items:center;justify-content:center;min-width:112px;height:78px;padding:8px 10px;background:#CC1414;border:1px solid #A61016;border-radius:4px;box-shadow:0 3px 10px rgba(26,26,26,.14)}.logo img{height:58px;width:auto;filter:brightness(0) invert(1)}
 nav.main{display:flex;gap:24px;font-size:14.5px;font-weight:500}
 nav.main a{text-decoration:none;color:var(--petrol);opacity:.8;padding-bottom:2px;border-bottom:1px solid transparent}
 nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
@@ -215,6 +215,10 @@ footer li{margin-bottom:9px}
 .form-msg.warn{background:#fff3cd;color:#664d03}
 .form-msg.err{background:#fbe4e2;color:#842029}
 .hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+
+.consent{display:grid;grid-template-columns:20px minmax(0,1fr);align-items:start;column-gap:12px;width:100%;max-width:100%;box-sizing:border-box;font-weight:400;font-size:.9rem;line-height:1.55}.consent > span{display:block;min-width:0;overflow-wrap:break-word;word-break:normal}.consent input{width:18px;height:18px;margin:3px 0 0;flex:none;accent-color:#A61016}
+@media(max-width:520px){.wrap{padding-inline:18px}.hrow{gap:10px;flex-wrap:wrap}.hactions{margin-inline-start:auto}.consent{font-size:.86rem}.card{padding:22px 18px!important}}
+.pillar{opacity:0;animation:portal-card-in .65s ease forwards}.pillar:nth-child(2){animation-delay:.12s}.pillar:nth-child(3){animation-delay:.24s}@keyframes portal-card-in{to{opacity:1}}@media(prefers-reduced-motion:reduce){.pillar{opacity:1;animation:none}}
 </style>
   <link rel="stylesheet" href="/assets/whatsapp-float.css">
 </head>
@@ -421,8 +425,8 @@ footer li{margin-bottom:9px}
   </div>
   <!-- Footer com CNPJ adicionado -->
   <div class="fbot">
-    <span>© 2026 YallaConecta · CNPJ 63.876.489/0001-80 · yallaconecta.com</span>
-    <span data-pt="Curitiba · Itapoá · Joinville · São Paulo · e todo o Brasil à distância" data-ar="كوريتيبا · إيتابوا · جوينفيل · ساو باولو · وكل البرازيل عن بُعد">Curitiba · Itapoá · Joinville · São Paulo</span>
+    <span>© 2026 YallaConecta</span>
+    <span data-pt="Atendimento remoto em todo o Brasil" data-ar="خدمة عن بُعد في جميع أنحاء البرازيل">Atendimento remoto em todo o Brasil</span>
   </div>
 </div></footer><script>
 function setLang(l){
@@ -433,8 +437,8 @@ function setLang(l){
     var t = ar ? el.getAttribute('data-ar') : el.getAttribute('data-pt');
     if(t) el.textContent = t;
   });
-  document.title = ar ? 'بوابة المترجم الشريك | يلا كونيكتا' : 'Portal do Tradutor Parceiro | YallaConecta';
-  var md = document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content', ar ? 'كن مترجمًا شريكًا في يلا كونيكتا ودع العمل الإداري علينا.' : 'Cadastre-se como tradutor juramentado parceiro da YallaConecta. Nós cuidamos da parte administrativa.');
+  document.title = ar ? 'بوابة المترجم الشريك | يلا كونيكتا' : 'Portal de parcerias para tradutores públicos | YallaConecta';
+  var md = document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content', ar ? 'كن مترجمًا شريكًا في يلا كونيكتا ودع العمل الإداري علينا.' : 'Cadastre-se na rede de tradutores públicos parceiros da YallaConecta. Receba projetos de tradução e interpretação com escopo e prazos organizados.');
   document.getElementById('b-pt').className = ar ? '' : 'on';
   document.getElementById('b-ar').className = ar ? 'on' : '';
   // Fix: forcar re-render dos selects em iOS Safari apos troca de idioma
@@ -633,20 +637,26 @@ document.getElementById('f-tradutor').addEventListener('submit', function(ev){
     'البريد الإلكتروني: ' + get('f-email'),
     'الهاتف: ' + get('f-tel'),
     'CPF/CNPJ: ' + get('f-doc'),
-    'رقم القيد: ' + get('f-matric'),
+    'رقم القيد: ' + get('f-matricula'),
+    'زوج اللغات: ' + get('f-idiomas'),
+    'ولاية القيد: ' + get('f-ufjunta'),
+    'العنوان: ' + get('f-logr') + ', ' + get('f-num') + (get('f-compl') ? ' - ' + get('f-compl') : '') + ', ' + get('f-cidade') + '/' + get('f-ufend') + ', CEP ' + get('f-cep'),
     'الرمز البريدي: ' + get('f-cep'),
     'نوع الترجمة: ' + tipos,
-    'ملاحظات: ' + get('f-obs')
+    'ملاحظات: ' + get('f-msg')
   ] : [
     'Olá! Quero me cadastrar como tradutor parceiro.',
     'Nome: ' + get('f-nome'),
     'E-mail: ' + get('f-email'),
     'Telefone: ' + get('f-tel'),
     'CPF/CNPJ: ' + get('f-doc'),
-    'Matrícula: ' + get('f-matric'),
+    'Matrícula: ' + get('f-matricula'),
+    'Par de idiomas: ' + get('f-idiomas'),
+    'UF da Junta: ' + get('f-ufjunta'),
+    'Endereço: ' + get('f-logr') + ', ' + get('f-num') + (get('f-compl') ? ' - ' + get('f-compl') : '') + ', ' + get('f-cidade') + '/' + get('f-ufend') + ', CEP ' + get('f-cep'),
     'CEP: ' + get('f-cep'),
     'Tipo de tradução: ' + tipos,
-    'Observações: ' + get('f-obs')
+    'Observações: ' + get('f-msg')
   ];
   var msg = lines.filter(function(l){ return l && !/:\s*$/.test(l); }).join('\n');
   var url = 'https://wa.me/5541992112999?text=' + encodeURIComponent(msg);
