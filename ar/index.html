@@ -30,7 +30,7 @@
 <style>
 :root{
   --petrol:#1A1A1A; --petrol-2:#101010; --teal:#CC1414; --gold:#CC1414; --gold-deep:#8A1111;
-  --sand:#F7F5F3; --paper:#FFFFFF; --ink:#1A1A1A; --muted:#5B5351; --hair:#E5E0DD;
+  --sand:#EEECE9; --paper:#FAF9F7; --ink:#1A1A1A; --muted:#57514F; --hair:#DDD8D3;
   --wa:#25D366; --red:#CC1414;
   --f-disp:'Cormorant Garamond',Georgia,serif;
   --f-body:'Inter',system-ui,-apple-system,sans-serif;
@@ -55,7 +55,7 @@ h2{font-size:clamp(32px,4.6vw,50px)}
 h3{font-size:22px;font-weight:600;font-family:var(--f-body);letter-spacing:-.01em;line-height:1.35}
 html[dir="rtl"] h3{font-family:var(--f-ar);font-size:21px}
 p{margin:0 0 16px}
-section{padding-block:var(--sp);scroll-margin-top:86px}
+section{padding-block:var(--sp);scroll-margin-top:148px}
 .rule{width:54px;height:2px;background:var(--gold);margin-bottom:22px}
 .eyebrow{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);font-family:var(--f-body);margin-bottom:14px}
 html[dir="rtl"] .eyebrow{letter-spacing:0;font-family:var(--f-ar);font-size:13px}
@@ -73,9 +73,9 @@ html:not([dir="rtl"]) .bridge-label{display:none}
 .sec-dark{background:var(--petrol);color:#E6F0EF}
 .sec-dark h2,.sec-dark h3{color:#fff}
 .sec-dark .eyebrow{color:#F4EFEC}
-.sec-dark .lead,.sec-dark .card p{color:#A9C3C1}
+.sec-dark .lead,.sec-dark .card p{color:#CFC6C3}
 .sec-dark .card{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.13)}
-.sec-dark .card{background:#F7F5F3;color:#171717;border-color:#D8D3CE}.sec-dark .card h3{color:#171717}.sec-dark .card p{color:#514B49}.sec-dark .card:hover{background:#FFFFFF;border-color:#A61016;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sec-dark .card{background:#242424;color:#F7F5F3;border-color:#454545}.sec-dark .card h3{color:#FFFFFF}.sec-dark .card p{color:#D2CCCA}.sec-dark .card:hover{background:#2B2B2B;border-color:#CC1414;box-shadow:0 10px 28px rgba(0,0,0,.2)}
 .sec-paper{background:var(--paper)}
 .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:2px;font-weight:600;text-decoration:none;font-family:var(--f-body);font-size:15.5px;letter-spacing:.01em;border:1px solid transparent;cursor:pointer;transition:.2s}
 html[dir="rtl"] .btn{font-family:var(--f-ar)}
@@ -89,7 +89,7 @@ html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .btn-ghost:hover{border-color:var(--petrol)}
 .sec-dark .btn-ghost,.hero .btn-ghost{border-color:rgba(255,255,255,.32);color:#E6F0EF}
 .sec-dark .btn-ghost:hover,.hero .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.07)}
-.topbar{background:var(--petrol-2);color:#9FBAB8;font-size:12.5px;letter-spacing:.02em;padding:9px 0}
+.topbar{background:var(--petrol-2);color:#D4CECB;font-size:12.5px;letter-spacing:.02em;padding:9px 0}
 .topbar .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(250,247,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
@@ -102,32 +102,32 @@ nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
 .langsw button{border:0;background:transparent;padding:8px 13px;font-weight:600;font-size:13px;cursor:pointer;color:var(--muted);font-family:var(--f-body);letter-spacing:.06em}
 .langsw button.on{background:var(--petrol);color:#fff}
 @media(max-width:980px){nav.main{display:none}}
-.hero{background:linear-gradient(165deg,#0B4042 0%,#062224 100%);color:#fff;position:relative;overflow:hidden;padding-block:clamp(72px,9vw,118px)}
-.hero::after{content:'';position:absolute;inset-inline-end:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(201,154,46,.18),transparent 65%)}
+.hero{background:linear-gradient(165deg,#1A1A1A 0%,#101010 100%);color:#fff;position:relative;overflow:hidden;padding-block:clamp(72px,9vw,118px)}
+.hero::after{content:'';position:absolute;inset-inline-end:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(204,20,20,.16),transparent 65%)}
 .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:52px;align-items:center;position:relative;z-index:2}
 @media(max-width:980px){.hero-grid{grid-template-columns:1fr;gap:38px}}
 .hero h1{font-size:clamp(40px,6.2vw,70px);font-weight:600;margin-bottom:22px}
 .hero h1 em{font-style:italic;color:var(--gold)}
-.hero .lead{color:#B4CECC;font-size:20px}
+.hero .lead{color:#D8D2CF;font-size:20px}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
 /* Parceiros institucionais - logo strip */
 .partner-strip{display:flex;gap:0;flex-wrap:wrap;border:1px solid rgba(255,255,255,.14);border-radius:4px;overflow:hidden;margin-top:36px}
 .partner-logo{flex:1;min-width:140px;padding:22px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border-right:1px solid rgba(255,255,255,.1);text-align:center}
 .partner-logo:last-child{border-right:0}
 .partner-logo-name{font-weight:700;font-size:16px;color:#fff;letter-spacing:-.01em;font-family:var(--f-disp)}
-.partner-logo-desc{font-size:12px;color:#8FAFAD;line-height:1.4}
-.partner-logo-badge{font-size:10px;padding:3px 8px;border:1px solid rgba(201,154,46,.5);border-radius:2px;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.partner-logo-desc{font-size:12px;color:#CFC6C3;line-height:1.4}
+.partner-logo-badge{font-size:10px;padding:3px 8px;border:1px solid rgba(204,20,20,.5);border-radius:2px;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 /* Decorativo no hero PT; ocultar em modo arabe (pagina ja esta em arabe) */
 .hero-ar{font-family:var(--f-ar-d);direction:rtl;font-size:21px;color:var(--gold);margin-bottom:16px;opacity:.95}
 html[dir="rtl"] .hero-ar{display:none}
 .facts{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:4px;padding:8px 24px}
-.facts .row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px;color:#A9C3C1}
+.facts .row{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:14.5px;color:#CFC6C3}
 .facts .row:last-child{border-bottom:0}
 .facts .row b{color:#fff;font-weight:600;text-align:end}
 .strip{background:#A61016;color:#FFFFFF;padding:12px 0;overflow:hidden;white-space:nowrap;font-size:14.5px;font-weight:600;letter-spacing:.02em}
 .chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
-.chip{font-size:13px;padding:6px 13px;border-radius:2px;background:#fff;border:1px solid #A61016;color:#1A1A1A;font-weight:600}
-.sec-dark .chip{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#C6DAD8}
+.chip{font-size:13px;padding:6px 13px;border-radius:2px;background:var(--sand);border:1px solid var(--hair);color:var(--muted);font-weight:500}
+.sec-dark .chip{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#E2DDDA}
 .tabs{display:flex;gap:0;flex-wrap:wrap;margin-bottom:30px;border-bottom:1px solid var(--hair)}
 .tab{padding:13px 22px;border:0;border-bottom:2px solid transparent;background:transparent;font-weight:600;cursor:pointer;font-size:15.5px;font-family:var(--f-body);color:var(--muted);margin-bottom:-1px}
 html[dir="rtl"] .tab{font-family:var(--f-ar)}
@@ -152,14 +152,14 @@ html[dir="rtl"] details.faq .ans{padding:0 0 22px 40px}
 .quote{font-family:var(--f-disp);font-size:clamp(24px,3.2vw,34px);font-style:italic;line-height:1.35;color:var(--petrol);max-width:24ch}
 html[dir="rtl"] .quote{font-family:var(--f-ar-d);font-style:normal}
 .sec-dark .quote{color:#fff}
-.cta-band{background:linear-gradient(135deg,#CFA137 0%,#E4BE58 100%);color:#241900;text-align:center}
+.cta-band{background:#1A1A1A;color:#FFFFFF;text-align:center}
 .cta-band h2{color:#241900}
 form .field{margin-bottom:16px}
 form label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px;letter-spacing:.03em}
 form input,form select,form textarea{width:100%;padding:13px 14px;border:1px solid var(--hair);border-radius:2px;font-family:inherit;font-size:16px;background:var(--paper);color:var(--ink)}
 form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--gold);outline-offset:-1px;border-color:var(--gold)}
-footer{background:var(--petrol-2);color:#9FBAB8;padding:64px 0 30px;font-size:15px}
-footer a{color:#C6DAD8;text-decoration:none}
+footer{background:var(--petrol-2);color:#D4CECB;padding:64px 0 30px;font-size:15px}
+footer a{color:#E2DDDA;text-decoration:none}
 footer a:hover{color:var(--gold)}
 .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
 @media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
@@ -179,21 +179,21 @@ footer li{margin-bottom:9px}
 .seal .mark{font-family:var(--f-disp);font-size:26px;color:var(--gold);line-height:1}
 .seal b{display:block;font-size:15px;font-weight:600}
 .seal span{font-size:13.5px;color:var(--muted)}
-.sec-dark .seal span{color:#A9C3C1}
+.sec-dark .seal span{color:#CFC6C3}
 .tbl-wrap{overflow-x:auto}
 /* Cartao de credenciais */
 .cred-row{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
 .cred-row:last-child{border-bottom:0}
 .cred-num{font-family:var(--f-disp);font-size:14px;color:var(--gold);font-weight:600;margin-top:2px}
 .cred-row b{display:block;font-size:15px;font-weight:600;color:#fff;margin-bottom:2px}
-.cred-row span{font-size:13.5px;color:#A9C3C1}
+.cred-row span{font-size:13.5px;color:#CFC6C3}
 /* Galeria de parcerias */
 .partner-gallery{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
 @media(max-width:680px){.partner-gallery{grid-template-columns:1fr}}
 .cima-cert{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.26);border-radius:4px;padding:30px 24px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:200px}
 .cima-cert .cima-logo{font-family:var(--f-disp);font-size:52px;color:var(--gold);line-height:1;margin-bottom:14px}
-.cima-cert .cima-label{font-size:14px;color:#C6DAD8;font-weight:600;margin-bottom:6px}
-.cima-cert .cima-sub{font-size:12.5px;color:#8FAFAD;line-height:1.6}
+.cima-cert .cima-label{font-size:14px;color:#E2DDDA;font-weight:600;margin-bottom:6px}
+.cima-cert .cima-sub{font-size:12.5px;color:#CFC6C3;line-height:1.6}
 .cima-cert .cima-issuer{margin-top:16px;font-size:11.5px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:600}
 
 /* v9: agrupamento da página inicial e páginas de serviço */
@@ -217,38 +217,37 @@ html[dir="rtl"] .grupo-pt{display:none}
 .rel-links a{color:var(--petrol);font-weight:600}
 .foot-svc a{color:inherit;margin-right:16px;display:inline-block}
 
-.logo{display:flex;flex:0 0 auto;align-items:center;justify-content:center;width:clamp(112px,13vw,148px);height:clamp(82px,9vw,108px);padding:8px 10px;background:#CC1414;border:1px solid #A61016;border-radius:4px;box-shadow:0 3px 10px rgba(26,26,26,.14)}
-.logo img{display:block;width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1)}
+.logo{display:flex;flex:0 0 auto;align-items:center;justify-content:center;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+.logo img{display:block;width:clamp(132px,14vw,160px);height:clamp(100px,10.5vw,120px);object-fit:contain;object-position:center;background:transparent;filter:none}
 .partner-banner{background:#A61016;color:#fff;border-block:1px solid #E85D64}
 .partner-banner .wrap{min-height:52px;display:flex;align-items:center;justify-content:center;gap:16px;padding-block:8px}
 .partner-banner p{margin:0;font-size:15px;font-weight:600;line-height:1.45;text-align:center}
 .partner-banner a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 16px;background:#fff;color:#8A1111;border:1px solid #fff;border-radius:3px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
 .partner-banner a:hover{background:#FFF4F4;border-color:#FFF4F4}
-.sec-dark .chip{background:#A61016;border-color:#F08B8B;color:#fff;font-weight:600}
-.partner-logo-card{min-height:138px;padding:14px 16px}
-.partner-logo-card img{max-height:88px}
-.partner-logo-card:nth-child(3) img{width:min(100%,220px);height:92px;max-height:none;object-fit:contain;object-position:center}
-.partner-logo-card:nth-child(4) img{width:auto;max-width:min(100%,142px);max-height:116px;object-fit:contain}
-@media(max-width:640px){.logo{width:106px;height:80px;padding:7px}.partner-banner .wrap{gap:10px;flex-wrap:wrap;padding-block:10px}.partner-banner p{font-size:14px}.partner-banner a{min-height:34px;padding:6px 13px}.partner-logo-card{min-height:132px;padding:12px}.partner-logo-card:nth-child(3) img{height:82px}.partner-logo-card:nth-child(4) img{max-width:min(100%,128px);max-height:108px}}
+.sec-dark .chip{background:#2B2B2B;border-color:#555;color:#F3EFED;font-weight:500}
+.partner-logo-card{min-height:228px;padding:16px}
+.partner-logo-card img{max-width:100%;max-height:100px}
+.partner-logo-card:nth-child(3) img{width:min(100%,210px);height:210px;max-height:none;object-fit:contain;object-position:center}
+.partner-logo-card:nth-child(4) img{width:min(100%,180px);height:214px;max-width:100%;max-height:none;object-fit:contain}
+@media(max-width:640px){.logo img{width:clamp(98px,28vw,132px);height:100px}.partner-banner .wrap{gap:10px;flex-wrap:wrap;padding-block:10px}.partner-banner p{font-size:14px}.partner-banner a{min-height:34px;padding:6px 13px}.partner-logo-card{min-height:198px;padding:12px}.partner-logo-card:nth-child(3) img{height:168px}.partner-logo-card:nth-child(4) img{width:min(100%,156px);height:184px}}
 .btn-wa,.wafloat{background:#128C52;color:#fff}.btn-wa:hover,.wafloat:hover{background:#0B6E3E}
 
 /* Revisão de contraste, leitura e hierarquia */
 .eyebrow,.grupo-pt{ text-transform:none; letter-spacing:.04em }
 .hero .btn-ghost{background:#F4F1EE!important;color:#191B1E!important;border:1px solid #D6D1CC!important}
 .hero .btn-ghost:hover{background:#E9E5E1!important;color:#101214!important}
-.facts{background:#F7F7F5;border:1px solid #E0DFDC;box-shadow:none}
+.facts{background:#F7F5F3;border:1px solid #DDD8D3;box-shadow:none}
 .facts .row{background:transparent;cursor:default}.facts-heading{margin:0;padding:0 0 10px;color:#292C30;font-size:.82rem;font-weight:700;letter-spacing:.02em}
 .facts .row span{color:#4C4F53}.facts .row b{color:#17191C}
 .partner-logo-card img{object-fit:contain}
-.partner-logo-card:nth-child(3) img{width:min(100%,240px);height:100px;max-height:none;object-fit:contain}
-.partner-logo-card:nth-child(4) img{max-width:min(100%,180px);max-height:116px;object-fit:contain}
+
 .chips>*{animation:chip-in .48s ease both}.chips>*:nth-child(2){animation-delay:.05s}.chips>*:nth-child(3){animation-delay:.1s}.chips>*:nth-child(4){animation-delay:.15s}.chips>*:nth-child(5){animation-delay:.2s}
 @keyframes chip-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.chips>*{animation:none}}
 .regulatory-note{margin:18px auto 0;max-width:78ch;color:#D3D7DA;font-size:.88rem;line-height:1.65}
 .halal-reference{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:7px 12px;color:#fff}.halal-reference>span{display:inline-grid;place-items:center;width:42px;height:42px;border:2px solid #F4EFEC;border-radius:50%;font-family:var(--f-ar-d);font-size:1rem;line-height:1.1;font-weight:700}.halal-reference small{font-size:.78rem}
 #livro span{text-transform:none!important;letter-spacing:.04em!important}.book-mark{font-size:2rem;line-height:1;margin:0 auto 10px;color:#E6E2DD}.book-mark svg{width:36px;height:36px;display:block;margin:auto}
-.cta-band{background:#F4F1EE;color:#191B1E;text-align:center;border-block:1px solid #DED9D4}.cta-band h2{color:#191B1E}.cta-band .wrap{padding-block:clamp(34px,5vw,56px)}.cta-band h2{max-width:22ch;margin-inline:auto;font-size:clamp(1.8rem,3.2vw,2.7rem)}.cta-band p{max-width:58ch;margin-inline:auto;font-size:1rem;line-height:1.65}
+.cta-band{background:#1A1A1A;color:#FFFFFF;text-align:center;border-block:1px solid #353535}.cta-band h2{color:#FFFFFF}.cta-band .wrap{padding-block:clamp(34px,5vw,56px)}.cta-band h2{max-width:22ch;margin-inline:auto;font-size:clamp(1.8rem,3.2vw,2.7rem)}.cta-band p{max-width:58ch;margin-inline:auto;font-size:1rem;line-height:1.65}
 .btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#087A46;color:#fff}.btn-wa:hover{background:#075F38}.btn-wa svg{width:21px;height:21px;flex:none}
 footer h4{letter-spacing:.04em;text-transform:none}
 @media(max-width:520px){.hrow{gap:8px}.hactions{gap:7px}.hactions .btn{padding-inline:11px}.langsw button{padding-inline:10px}}
@@ -292,7 +291,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 <p class="lead" data-ar="كاتب العدل، الشرطة الفيدرالية، الجامعة، القنصلية: لكل جهة طريقتها في طلب المستند، وأي تفصيل خاطئ يؤخر معاملتك. أرسل صورة المستند عبر واتساب، ونحن نتحقق مما تطلبه الجهة ونتولى الترجمة بين العربية والبرتغالية من البداية حتى النهاية." data-pt="Cartório, Polícia Federal, universidade, consulado: cada um pede o documento de um jeito, e um detalhe errado atrasa o seu processo. Você manda a foto pelo WhatsApp, nós conferimos o que o órgão exige e cuidamos da tradução árabe-português do começo ao fim.">كاتب العدل، الشرطة الفيدرالية، الجامعة، القنصلية: لكل جهة طريقتها في طلب المستند، وأي تفصيل خاطئ يؤخر معاملتك. أرسل صورة المستند عبر واتساب، ونحن نتحقق مما تطلبه الجهة ونتولى الترجمة بين العربية والبرتغالية من البداية حتى النهاية.</p>
 <div class="cta">
 <a class="btn btn-wa" href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.%20Vou%20enviar%20as%20fotos%20dos%20documentos." rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3ZM12.2 21.6h-.1c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.3a9.7 9.7 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8Zm5.4-7.3c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.9-2-.2-.5-.5-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4Z"/></svg><span data-ar="أرسل صورة المستند عبر واتساب وسنتابع معك الخطوات التالية" data-pt="Enviar documentos pelo WhatsApp">أرسل صورة المستند عبر واتساب وسنتابع معك الخطوات التالية</span></a>
-<a class="btn btn-ghost" href="#servicos"><span data-ar="اكتشف الخدمات" data-pt="Ver o que fazemos">اكتشف الخدمات</span></a>
+<a class="btn btn-ghost" href="#servicos"><span data-ar="عرض الخدمات" data-pt="Ver serviços">عرض الخدمات</span></a>
 </div>
 </div>
 <div class="facts" role="list" aria-label="Informações do atendimento"><p class="facts-heading" data-pt="Informações do atendimento" data-ar="معلومات الخدمة">معلومات الخدمة</p>
@@ -469,7 +468,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 <div class="reveal">
 <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:4px;padding:26px 28px">
 <div class="eyebrow" data-ar="فريق يلا كونيكتا" data-pt="Equipe YallaConecta" style="margin-bottom:4px">فريق يلا كونيكتا</div>
-<p data-ar="مترجمون محترفون ومحلَّفون متخصصون" data-pt="Tradutores profissionais e juramentados especializados" style="font-size:14px;color:#A9C3C1;margin-bottom:20px">مترجمون محترفون ومحلَّفون متخصصون</p>
+<p data-ar="مترجمون محترفون ومحلَّفون متخصصون" data-pt="Tradutores profissionais e juramentados especializados" style="font-size:14px;color:#CFC6C3;margin-bottom:20px">مترجمون محترفون ومحلَّفون متخصصون</p>
 <div class="cred-row">
 <span class="cred-num">01</span>
 <div><b data-ar="مترجمون محلَّفون" data-pt="Tradutores juramentados">مترجمون محلَّفون</b><span data-ar="عربي-برتغالي وبرتغالي-عربي" data-pt="Árabe-português e português-árabe">عربي-برتغالي وبرتغالي-عربي</span></div>
@@ -512,8 +511,8 @@ footer h4{letter-spacing:.04em;text-transform:none}
 <div class="seal"><span class="mark">◆</span><div><b>CIMA</b><span data-ar="أول مركز معتمد لشهادة CIMA في البرازيل، بتأكيد من معهد العالم العربي." data-pt="Primeiro centro credenciado do CIMA no Brasil, confirmado pelo Institut du Monde Arabe.">أول مركز معتمد لشهادة CIMA في البرازيل، بتأكيد من معهد العالم العربي.</span></div></div>
 <div class="seal"><span class="mark">◆</span><div><b>UFPR</b><span data-ar="شراكات أكاديمية مع جامعة بارانا الفيدرالية (UFPR)." data-pt="Parcerias acadêmicas com a Universidade Federal do Paraná (UFPR).">شراكات أكاديمية مع جامعة بارانا الفيدرالية (UFPR).</span></div></div>
 </div>
-<p style="margin-top:20px;font-size:14.5px;color:#8FAFAD">
-<a data-ar="منشور معهد العالم العربي: «CIMA : maintenant au Brésil !» (٢٥/٠٢/٢٠٢٦)" data-pt='Publicação do Institut du Monde Arabe: "CIMA : maintenant au Brésil !" (25/02/2026)' href="https://www.imarabe.org/fr/magazine/cima-maintenant-au-bresil" rel="noopener" style="color:#C6DAD8;text-decoration:underline" target="_blank">منشور معهد العالم العربي: «CIMA : maintenant au Brésil !» (٢٥/٠٢/٢٠٢٦)</a>
+<p style="margin-top:20px;font-size:14.5px;color:#CFC6C3">
+<a data-ar="منشور معهد العالم العربي: «CIMA : maintenant au Brésil !» (٢٥/٠٢/٢٠٢٦)" data-pt='Publicação do Institut du Monde Arabe: "CIMA : maintenant au Brésil !" (25/02/2026)' href="https://www.imarabe.org/fr/magazine/cima-maintenant-au-bresil" rel="noopener" style="color:#E2DDDA;text-decoration:underline" target="_blank">منشور معهد العالم العربي: «CIMA : maintenant au Brésil !» (٢٥/٠٢/٢٠٢٦)</a>
 </p>
 <!-- Faixa visual de parceiros institucionais -->
 <div class="eyebrow" data-ar="حضور مؤسسي معترف به" data-pt="Presença institucional reconhecida" style="margin-top:52px;margin-bottom:12px">حضور مؤسسي معترف به</div>
@@ -540,7 +539,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 </div>
 </div>
 </div>
-<div class="reveal" style="margin-top:30px"><a class="btn btn-partner" href="../portal-tradutor.html"><span data-ar="أنا مترجم محلّف: أريد أن أكون شريكًا" data-pt="Sou tradutor juramentado: quero ser parceiro">أنا مترجم محلّف: أريد أن أكون شريكًا</span></a></div>
+
 </div></section><section class="sec-paper" id="cidades"><div class="wrap">
 <div class="reveal" style="margin-bottom:44px">
 <div class="rule"></div>
@@ -567,8 +566,8 @@ footer h4{letter-spacing:.04em;text-transform:none}
 <div class="rule" style="margin:0 auto 18px"></div>
 <div class="book-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M4 6.5c4.2-.8 8.2.1 12 2.7v17c-3.8-2.6-7.8-3.5-12-2.7v-17Zm24 0c-4.2-.8-8.2.1-12 2.7v17c3.8-2.6 7.8-3.5 12-2.7v-17Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><div class="eyebrow" data-ar="الثقافة والتعليم" data-pt="Cultura e educação">الثقافة والتعليم</div>
 <h2 data-ar="البرتغالية للاجئين والمهاجرين" data-pt="Português para refugiados e imigrantes" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:16px">البرتغالية للاجئين والمهاجرين</h2>
-<p data-ar="كتاب لتعلّم البرتغالية للاجئين والمهاجرين، يهدف إلى دعم التواصل والاندماج الثقافي في البرازيل." data-pt="Livro de português para refugiados e imigrantes, com situações do dia a dia, explicações acessíveis e referências culturais para apoiar a chegada e a vida no Brasil." style="color:#9FBAB8;font-size:1rem;line-height:1.75;max-width:560px;margin:0 auto 20px">كتاب لتعلّم البرتغالية للاجئين والمهاجرين، يهدف إلى دعم التواصل والاندماج الثقافي في البرازيل.</p>
-<span data-ar="قريبًا" data-pt="Em breve" style="display:inline-block;border:1px solid rgba(201,154,46,.6);color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:6px 18px;border-radius:3px">قريبًا</span>
+<p data-ar="كتاب لتعلّم البرتغالية للاجئين والمهاجرين، يهدف إلى دعم التواصل والاندماج الثقافي في البرازيل." data-pt="Livro de português para refugiados e imigrantes, com situações do dia a dia, explicações acessíveis e referências culturais para apoiar a chegada e a vida no Brasil." style="color:#D4CECB;font-size:1rem;line-height:1.75;max-width:560px;margin:0 auto 20px">كتاب لتعلّم البرتغالية للاجئين والمهاجرين، يهدف إلى دعم التواصل والاندماج الثقافي في البرازيل.</p>
+<span data-ar="قريبًا" data-pt="Em breve" style="display:inline-block;border:1px solid rgba(204,20,20,.6);color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:6px 18px;border-radius:3px">قريبًا</span>
 </div>
 </div></section></div><div class="grupo grupo-e"><div class="grupo-cab reveal"><span aria-hidden="true" class="grupo-ar" dir="rtl" lang="ar">تواصل</span><span class="grupo-pt" data-ar="تواصل" data-pt="Fale com a gente">تواصل</span></div><section class="sec-paper" id="duvidas"><div class="wrap">
 <div class="reveal">
@@ -629,8 +628,8 @@ footer h4{letter-spacing:.04em;text-transform:none}
 </div>
 </div></section><section class="cta-band"><div class="wrap">
 <h2 class="reveal" data-ar="يلا، لنعمل معًا على إنجاز مستنداتك." data-pt="Yalla - vamos resolver os seus documentos.">يلا، لنعمل معًا على إنجاز مستنداتك.</h2>
-<p class="reveal" data-ar="خدمات ترجمة عربية وبرتغالية تراعي السياق ومتطلبات الجهة المستقبِلة." data-pt="Árabe e português, com validade nos dois mundos." style="margin:16px auto 28px;max-width:56ch;font-size:18px;color:#3A2A00">خدمات ترجمة عربية وبرتغالية تراعي السياق ومتطلبات الجهة المستقبِلة.</p>
-<a class="btn btn-dark reveal" href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." rel="noopener" target="_blank"><span data-ar="تواصل الآن على واتساب" data-pt="Falar agora no WhatsApp">تواصل الآن على واتساب</span></a>
+<p class="reveal" data-ar="خدمات ترجمة عربية وبرتغالية تراعي السياق ومتطلبات الجهة المستقبِلة." data-pt="Árabe e português, com validade nos dois mundos." style="margin:16px auto 28px;max-width:56ch;font-size:18px;color:#D2CCCA">خدمات ترجمة عربية وبرتغالية تراعي السياق ومتطلبات الجهة المستقبِلة.</p>
+<a class="btn btn-partner reveal" href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." rel="noopener" target="_blank"><span data-ar="تواصل الآن على واتساب" data-pt="Falar agora no WhatsApp">تواصل الآن على واتساب</span></a>
 </div></section></div>
 <!-- Secao "Quem conduz": reestruturada para foco institucional, nao so pessoal -->
 <!-- Livro em breve -->

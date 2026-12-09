@@ -29,7 +29,7 @@
 <style>
 :root{
   --petrol:#1A1A1A; --petrol-2:#101010; --teal:#CC1414; --gold:#CC1414; --gold-deep:#8A1111;
-  --sand:#F7F5F3; --paper:#FFFFFF; --ink:#1A1A1A; --muted:#5B5351; --hair:#E5E0DD;
+  --sand:#EEECE9; --paper:#FAF9F7; --ink:#1A1A1A; --muted:#57514F; --hair:#DDD8D3;
   --wa:#25D366; --red:#CC1414;
   --f-disp:'Cormorant Garamond',Georgia,serif;
   --f-body:'Inter',system-ui,-apple-system,sans-serif;
@@ -54,7 +54,7 @@ h2{font-size:clamp(32px,4.6vw,50px)}
 h3{font-size:22px;font-weight:600;font-family:var(--f-body);letter-spacing:-.01em;line-height:1.35}
 html[dir="rtl"] h3{font-family:var(--f-ar);font-size:21px}
 p{margin:0 0 16px}
-section{padding-block:var(--sp);scroll-margin-top:86px}
+section{padding-block:var(--sp);scroll-margin-top:148px}
 .rule{width:54px;height:2px;background:var(--gold);margin-bottom:22px}
 .eyebrow{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--gold-deep);font-family:var(--f-body);margin-bottom:14px}
 html[dir="rtl"] .eyebrow{letter-spacing:0;font-family:var(--f-ar);font-size:13px}
@@ -74,7 +74,7 @@ html:not([dir="rtl"]) .bridge-label{display:none}
 .sec-dark .eyebrow{color:#F4EFEC}
 .sec-dark .lead,.sec-dark .card p{color:#CFC6C3}
 .sec-dark .card{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.13)}
-.sec-dark .card{background:#F7F5F3;color:#171717;border-color:#D8D3CE}.sec-dark .card h3{color:#171717}.sec-dark .card p{color:#514B49}.sec-dark .card:hover{background:#FFFFFF;border-color:#A61016;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sec-dark .card{background:#242424;color:#F7F5F3;border-color:#454545}.sec-dark .card h3{color:#FFFFFF}.sec-dark .card p{color:#D2CCCA}.sec-dark .card:hover{background:#2B2B2B;border-color:#CC1414;box-shadow:0 10px 28px rgba(0,0,0,.2)}
 .sec-paper{background:var(--paper)}
 .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:2px;font-weight:600;text-decoration:none;font-family:var(--f-body);font-size:15.5px;letter-spacing:.01em;border:1px solid transparent;cursor:pointer;transition:.2s}
 html[dir="rtl"] .btn{font-family:var(--f-ar)}
@@ -125,7 +125,7 @@ html[dir="rtl"] .hero-ar{display:none}
 .facts .row b{color:#fff;font-weight:600;text-align:end}
 .strip{background:#A61016;color:#FFFFFF;padding:12px 0;overflow:hidden;white-space:nowrap;font-size:14.5px;font-weight:600;letter-spacing:.02em}.strip-track{display:flex;width:max-content;align-items:center;animation:strip-marquee 34s linear infinite}.strip-track span{flex:0 0 auto;padding-inline:24px}@keyframes strip-marquee{to{transform:translateX(-50%)}}.strip:hover .strip-track{animation-play-state:paused}html[dir=rtl] .strip-track{animation-direction:reverse}@media(prefers-reduced-motion:reduce){.strip-track{animation:none;transform:none}}
 .chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
-.chip{font-size:13px;padding:6px 13px;border-radius:2px;background:#fff;border:1px solid #A61016;color:#1A1A1A;font-weight:600}
+.chip{font-size:13px;padding:6px 13px;border-radius:2px;background:var(--sand);border:1px solid var(--hair);color:var(--muted);font-weight:500}
 .sec-dark .chip{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#E2DDDA}
 .tabs{display:flex;gap:0;flex-wrap:wrap;margin-bottom:30px;border-bottom:1px solid var(--hair)}
 .tab{padding:13px 22px;border:0;border-bottom:2px solid transparent;background:transparent;font-weight:600;cursor:pointer;font-size:15.5px;font-family:var(--f-body);color:var(--muted);margin-bottom:-1px}
@@ -218,39 +218,38 @@ footer li{margin-bottom:9px}
 @media(max-width:880px){.partner-logos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.partner-logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-.logo{display:flex;flex:0 0 auto;align-items:center;justify-content:center;width:clamp(112px,13vw,148px);height:clamp(82px,9vw,108px);padding:8px 10px;background:#CC1414;border:1px solid #A61016;border-radius:4px;box-shadow:0 3px 10px rgba(26,26,26,.14)}
-.logo img{display:block;width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1)}
+.logo{display:flex;flex:0 0 auto;align-items:center;justify-content:center;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+.logo img{display:block;width:clamp(132px,14vw,160px);height:clamp(100px,10.5vw,120px);object-fit:contain;object-position:center;background:transparent;filter:none}
 .partner-banner{background:#A61016;color:#fff;border-block:1px solid #E85D64}
 .partner-banner .wrap{min-height:52px;display:flex;align-items:center;justify-content:center;gap:16px;padding-block:8px}
 .partner-banner p{margin:0;font-size:15px;font-weight:600;line-height:1.45;text-align:center}
 .partner-banner a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 16px;background:#fff;color:#8A1111;border:1px solid #fff;border-radius:3px;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
 .partner-banner a:hover{background:#FFF4F4;border-color:#FFF4F4}
-.sec-dark .chip{background:#A61016;border-color:#F08B8B;color:#fff;font-weight:600}
-.partner-logo-card{min-height:138px;padding:14px 16px}
-.partner-logo-card img{max-height:88px}
-.partner-logo-card:nth-child(3) img{width:min(100%,220px);height:92px;max-height:none;object-fit:contain;object-position:center}
-.partner-logo-card:nth-child(4) img{width:auto;max-width:min(100%,142px);max-height:116px;object-fit:contain}
-@media(max-width:640px){.logo{width:106px;height:80px;padding:7px}.partner-banner .wrap{gap:10px;flex-wrap:wrap;padding-block:10px}.partner-banner p{font-size:14px}.partner-banner a{min-height:34px;padding:6px 13px}.partner-logo-card{min-height:132px;padding:12px}.partner-logo-card:nth-child(3) img{height:82px}.partner-logo-card:nth-child(4) img{max-width:min(100%,128px);max-height:108px}}
+.sec-dark .chip{background:#2B2B2B;border-color:#555;color:#F3EFED;font-weight:500}
+.partner-logo-card{min-height:228px;padding:16px}
+.partner-logo-card img{max-width:100%;max-height:100px}
+.partner-logo-card:nth-child(3) img{width:min(100%,210px);height:210px;max-height:none;object-fit:contain;object-position:center}
+.partner-logo-card:nth-child(4) img{width:min(100%,180px);height:214px;max-width:100%;max-height:none;object-fit:contain}
+@media(max-width:640px){.logo img{width:clamp(98px,28vw,132px);height:100px}.partner-banner .wrap{gap:10px;flex-wrap:wrap;padding-block:10px}.partner-banner p{font-size:14px}.partner-banner a{min-height:34px;padding:6px 13px}.partner-logo-card{min-height:198px;padding:12px}.partner-logo-card:nth-child(3) img{height:168px}.partner-logo-card:nth-child(4) img{width:min(100%,156px);height:184px}}
 
-.city-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.city-links a{display:inline-flex;align-items:center;min-height:42px;padding:9px 14px;border:1px solid #A61016;border-radius:3px;background:#fff;color:#7F1010;font-weight:650;text-decoration:none;transition:background .2s,color .2s,transform .2s}.city-links a:hover{background:#A61016;color:#fff;transform:translateY(-2px)}.btn-wa,.wafloat{background:#128C52;color:#fff}.btn-wa:hover,.wafloat:hover{background:#0B6E3E}.partner-logo-card:nth-child(3) img{max-width:min(100%,230px);object-fit:contain}
+.city-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px}.city-links a{display:inline-flex;align-items:center;min-height:36px;padding:4px 0;border:0;border-bottom:1px solid transparent;border-radius:0;background:transparent;color:var(--gold-deep);font-weight:600;text-decoration:none;transition:color .2s,border-color .2s}.city-links a:hover{color:var(--ink);border-bottom-color:var(--gold);transform:none}.btn-wa,.wafloat{background:#128C52;color:#fff}.btn-wa:hover,.wafloat:hover{background:#0B6E3E}
 
 /* Revisão de contraste, leitura e hierarquia */
 .eyebrow,.grupo-pt{ text-transform:none; letter-spacing:.04em }
 .hero .btn-ghost{background:#F4F1EE!important;color:#191B1E!important;border:1px solid #D6D1CC!important}
 .hero .btn-ghost:hover{background:#E9E5E1!important;color:#101214!important}
-.facts{background:#F7F7F5;border:1px solid #E0DFDC;box-shadow:none}
+.facts{background:#F7F5F3;border:1px solid #DDD8D3;box-shadow:none}
 .facts .row{background:transparent;cursor:default}.facts-heading{margin:0;padding:0 0 10px;color:#292C30;font-size:.82rem;font-weight:700;letter-spacing:.02em}
 .facts .row span{color:#4C4F53}.facts .row b{color:#17191C}
 .partner-logo-card img{object-fit:contain}
-.partner-logo-card:nth-child(3) img{width:min(100%,240px);height:100px;max-height:none;object-fit:contain}
-.partner-logo-card:nth-child(4) img{max-width:min(100%,180px);max-height:116px;object-fit:contain}
+
 .chips>*{animation:chip-in .48s ease both}.chips>*:nth-child(2){animation-delay:.05s}.chips>*:nth-child(3){animation-delay:.1s}.chips>*:nth-child(4){animation-delay:.15s}.chips>*:nth-child(5){animation-delay:.2s}
 @keyframes chip-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.chips>*{animation:none}}
 .regulatory-note{margin:18px auto 0;max-width:78ch;color:#D3D7DA;font-size:.88rem;line-height:1.65}
 .halal-reference{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:7px 12px;color:#fff}.halal-reference>span{display:inline-grid;place-items:center;width:42px;height:42px;border:2px solid #F4EFEC;border-radius:50%;font-family:var(--f-ar-d);font-size:1rem;line-height:1.1;font-weight:700}.halal-reference small{font-size:.78rem}
 #livro span{text-transform:none!important;letter-spacing:.04em!important}.book-mark{font-size:2rem;line-height:1;margin:0 auto 10px;color:#E6E2DD}.book-mark svg{width:36px;height:36px;display:block;margin:auto}
-.cta-band{background:#F4F1EE;color:#191B1E;text-align:center;border-block:1px solid #DED9D4}.cta-band h2{color:#191B1E}.cta-band .wrap{padding-block:clamp(34px,5vw,56px)}.cta-band h2{max-width:22ch;margin-inline:auto;font-size:clamp(1.8rem,3.2vw,2.7rem)}.cta-band p{max-width:58ch;margin-inline:auto;font-size:1rem;line-height:1.65}
+.cta-band{background:#1A1A1A;color:#FFFFFF;text-align:center;border-block:1px solid #353535}.cta-band h2{color:#FFFFFF}.cta-band .wrap{padding-block:clamp(34px,5vw,56px)}.cta-band h2{max-width:22ch;margin-inline:auto;font-size:clamp(1.8rem,3.2vw,2.7rem)}.cta-band p{max-width:58ch;margin-inline:auto;font-size:1rem;line-height:1.65}
 .btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#087A46;color:#fff}.btn-wa:hover{background:#075F38}.btn-wa svg{width:21px;height:21px;flex:none}
 footer h4{letter-spacing:.04em;text-transform:none}
 @media(max-width:520px){.hrow{gap:8px}.hactions{gap:7px}.hactions .btn{padding-inline:11px}.langsw button{padding-inline:10px}}
@@ -277,7 +276,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
     <a href="#rotulos" data-pt="Rótulos" data-ar="الملصقات">Rótulos</a>
 
     <a href="#parceiros" data-pt="Parcerias" data-ar="الشراكات">Parcerias</a>
-    <a href="#cta-tradutor" data-pt="Tradutores" data-ar="مترجمون">Tradutores</a>
+    <a href="portal-tradutor.html" data-pt="Tradutores" data-ar="مترجمون">Tradutores</a>
     <a href="#contato" data-pt="Contato" data-ar="تواصل">Contato</a>
   </nav>
   <div class="hactions">
@@ -299,11 +298,11 @@ footer h4{letter-spacing:.04em;text-transform:none}
     <p class="lead" data-pt="Você acompanha cada etapa com um único ponto de contato: análise dos documentos, confirmação dos requisitos e coordenação da entrega. Também atendemos empresas com tradução técnica, interpretação e localização para o mercado árabe." data-ar="تتابع جميع الخطوات عبر جهة اتصال واحدة: مراجعة المستندات، وتأكيد المتطلبات، وتنسيق التسليم. كما نخدم الشركات بالترجمة التقنية والترجمة الشفوية وصياغة المحتوى بما يناسب الجمهور العربي.">Você acompanha cada etapa com um único ponto de contato: análise dos documentos, confirmação dos requisitos e coordenação da entrega. Também atendemos empresas com tradução técnica, interpretação e localização para o mercado árabe.</p>
     <div class="cta">
       <a class="btn btn-wa" href="https://wa.me/5541992112999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.%20Vou%20enviar%20as%20fotos%20dos%20documentos." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.5-8.3ZM12.2 21.6h-.1c-1.7 0-3.4-.5-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.3a9.7 9.7 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8Zm5.4-7.3c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.5-.9-2-.2-.5-.5-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.4Z"/></svg><span data-pt="Enviar documentos pelo WhatsApp" data-ar="أرسل صورة المستند، وسنوضح لك الخطوات.">Enviar documentos pelo WhatsApp</span></a>
-      <a class="btn btn-ghost" href="#servicos"><span data-pt="Conheça os serviços" data-ar="اكتشف الخدمات">Conheça os serviços</span></a>
+      <a class="btn btn-ghost" href="#servicos"><span data-pt="Ver serviços" data-ar="عرض الخدمات">Ver serviços</span></a>
     </div>
     <div class="order-status" data-yalla-availability role="status" aria-live="polite" data-state="open">
       <span class="order-status-dot" aria-hidden="true"></span>
-      <span data-open-pt="Pedidos online abertos" data-closed-pt="Pedidos online fechados no momento" data-open-ar="نستقبل طلبات الترجمة عبر الإنترنت" data-closed-ar="استقبال طلبات الترجمة متوقف مؤقتًا">Pedidos online abertos</span>
+      <span data-open-pt="Pedidos online abertos" data-closed-pt="Consulte a disponibilidade pelo WhatsApp" data-open-ar="نستقبل طلبات الترجمة عبر الإنترنت" data-closed-ar="للاستفسار عن التوفر، تواصل عبر واتساب">Pedidos online abertos</span>
     </div>
   </div>
   <div class="facts" role="list" aria-label="Informações do atendimento"><p class="facts-heading" data-pt="Informações do atendimento" data-ar="معلومات الخدمة">Informações do atendimento</p>
@@ -595,15 +594,6 @@ footer h4{letter-spacing:.04em;text-transform:none}
 </div></section>
 
 
-<section class="sec-dark" id="cta-tradutor" style="padding-block:clamp(56px,7vw,80px)"><div class="wrap">
-  <div class="reveal" style="max-width:720px;margin:0 auto;text-align:center">
-    <div class="rule" style="margin:0 auto 18px"></div>
-    <div class="eyebrow" data-pt="Rede de tradutores parceiros" data-ar="شبكة المترجمين الشركاء">Rede de tradutores parceiros</div>
-    <h2 style="font-size:clamp(1.8rem,3.2vw,2.6rem);margin-bottom:16px" data-pt="Tradutor Público? Conheça a rede YallaConecta." data-ar="مترجم محلّف؟ تعرّف إلى شبكة يلا كونيكتا.">Tradutor Público? Conheça a rede YallaConecta.</h2>
-    <p style="color:#D4CECB;font-size:1.05rem;line-height:1.75;max-width:600px;margin:0 auto 24px" data-pt="Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas. Envie seu número de matrícula, Junta, idiomas de origem e destino, e a sua disponibilidade. Nós coordenamos a demanda e você assina." data-ar="نتعاون مع مترجمين محلّفين مسجّلين لدى أي مجلس تجارة في البرازيل، في جميع أزواج اللغات. أرسل رقم قيدك، اسم المجلس، لغات المصدر والهدف، وتوفّرك. نحن نتولى التنسيق وأنت توقّع الترجمة.">Trabalhamos com Tradutores Públicos matriculados em qualquer Junta Comercial do Brasil, em qualquer par de idiomas. Envie seu número de matrícula, Junta, idiomas de origem e destino, e a sua disponibilidade. Nós coordenamos a demanda e você assina.</p>
-    <a href="portal-tradutor.html" class="btn btn-partner"><span data-pt="Acessar portal de cadastro" data-ar="فتح بوابة التسجيل">Acessar portal de cadastro</span></a>
-  </div>
-</div></section>
 
 <footer><div class="wrap"><p style="margin:0 0 14px"><a href="ar/" lang="ar" hreflang="ar" style="color:inherit">العربية: ترجمة محلفة عربي-برتغالي</a></p>
   <div class="fgrid">
