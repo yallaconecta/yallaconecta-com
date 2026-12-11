@@ -94,10 +94,21 @@ html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .topbar .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(250,247,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
+.skip-link{position:absolute;inset-inline-start:16px;top:-60px;z-index:1000;padding:10px 14px;background:#fff;color:#1A1A1A;font-weight:700}
+.skip-link:focus{top:12px}
 .logo img{height:64px;width:auto}
 nav.main{display:flex;gap:24px;font-size:14.5px;font-weight:500}
 nav.main a{text-decoration:none;color:var(--petrol);opacity:.8;padding-bottom:2px;border-bottom:1px solid transparent}
 nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
+.mobile-menu{display:none;position:relative}
+.mobile-menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 11px;border:1px solid var(--hair);background:var(--paper);color:var(--petrol);font-size:14px;font-weight:600;cursor:pointer;list-style:none}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu summary svg{width:19px;height:19px;flex:none}
+.mobile-menu nav{position:absolute;top:calc(100% + 10px);inset-inline-end:0;z-index:100;width:min(86vw,360px);padding:10px;background:var(--paper);border:1px solid var(--hair);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.mobile-menu nav a{display:flex;align-items:center;min-height:46px;padding:8px 12px;color:var(--petrol);font-size:15px;text-decoration:none}
+.mobile-menu nav a+a{border-top:1px solid var(--hair)}
+.mobile-menu nav a:hover,.mobile-menu nav a:focus-visible{background:var(--sand)}
+.mobile-menu summary:focus-visible,.mobile-menu nav a:focus-visible,.skip-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hactions{display:flex;align-items:center;gap:12px}
 .langsw{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden;background:var(--paper)}
 .langsw button{border:0;background:transparent;padding:8px 13px;font-weight:600;font-size:13px;cursor:pointer;color:var(--muted);font-family:var(--f-body);letter-spacing:.06em}
@@ -105,7 +116,8 @@ nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
 .langsw a{display:inline-flex;align-items:center;gap:5px;padding:8px 10px;color:var(--muted);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
 .langsw a:hover{background:var(--sand);color:var(--ink)}
 .langsw .flag{font-size:16px;line-height:1}
-@media(max-width:980px){nav.main{display:none}}
+@media(max-width:980px){nav.main{display:none}.mobile-menu{display:block}}
+@media(min-width:981px){.mobile-menu{display:none!important}}
 .hero{background:linear-gradient(165deg,#1A1A1A 0%,#101010 100%);color:#fff;position:relative;overflow:hidden;padding-block:clamp(72px,9vw,118px)}
 .hero::after{content:'';position:absolute;inset-inline-end:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(204,20,20,.16),transparent 65%)}
 .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:52px;align-items:center;position:relative;z-index:2}
@@ -268,7 +280,7 @@ html[dir="rtl"] .grupo-pt{display:none}
 .cta-band{background:#1A1A1A;color:#FFFFFF;text-align:center;border-block:1px solid #353535}.cta-band h2{color:#FFFFFF}.cta-band .wrap{padding-block:clamp(34px,5vw,56px)}.cta-band h2{max-width:22ch;margin-inline:auto;font-size:clamp(1.8rem,3.2vw,2.7rem)}.cta-band p{max-width:58ch;margin-inline:auto;font-size:1rem;line-height:1.65}
 .btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#087A46;color:#fff}.btn-wa:hover{background:#075F38}.btn-wa svg{width:21px;height:21px;flex:none}
 footer h4{letter-spacing:.04em;text-transform:none}
-@media(max-width:520px){.hrow{gap:8px}.hactions{gap:7px}.hactions .btn{padding-inline:11px}.langsw button,.langsw a{padding-inline:7px;font-size:12px}}
+@media(max-width:520px){.hrow{gap:8px;flex-wrap:wrap}.hactions{gap:7px}.hactions .btn{padding-inline:11px}.langsw button,.langsw a{padding-inline:7px;font-size:12px}}
 
 @media(max-width:520px){.org{grid-template-columns:34px minmax(0,1fr)!important;min-width:0;max-width:100%;box-sizing:border-box}.org>*{min-width:0;overflow-wrap:anywhere}}
 
@@ -294,13 +306,14 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما الفرق بين الترجمة المحلّفة والترجمة المعتمدة؟","acceptedAnswer":{"@type":"Answer","text":"للترجمة المحلّفة حجية رسمية ويوقّعها مترجم عمومي مسجّل. أما الترجمة المعتمدة فتُرفق بإقرار موقّع بمطابقة النص للأصل. تحقق من متطلبات الجهة المستقبِلة قبل الطلب."}},{"@type":"Question","name":"هل يجب إرسال المستند الأصلي بالبريد؟","acceptedAnswer":{"@type":"Answer","text":"لا يلزم إرسال الأصل في معظم الحالات. تكفي صورة واضحة أو نسخة PDF لبدء التقييم، وقد تتطلب بعض الجهات الاطلاع على الأصل أو نسخة ورقية؛ نوضح ذلك قبل بدء الخدمة."}},{"@type":"Question","name":"كم يستغرق إنجاز الترجمة؟","acceptedAnswer":{"@type":"Answer","text":"تختلف المدة بحسب نوع المستند وحجمه ومتطلبات المراجعة. نحدد المدة في عرض السعر قبل بدء العمل."}},{"@type":"Question","name":"هل يمكن التواصل معكم باللغة العربية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. يمكن التواصل بالعربية الفصحى أو باللهجة الشامية السورية واللبنانية، كما يمكننا تقديم الخدمة بالبرتغالية."}},{"@type":"Question","name":"هل تتضمن الترجمة توثيق توقيع المترجم لدى كاتب العدل؟","acceptedAnswer":{"@type":"Answer","text":"نعم. تُسلَّم الترجمات مع توثيق توقيع المترجم المحلّف لدى كاتب العدل. ويُجرى الأبوستيل على نحو منفصل عند طلب الجهة أو الدولة المستقبِلة."}},{"@type":"Question","name":"هل تترجمون ملصقات الأغذية والأدوية ومواد التنظيف؟","acceptedAnswer":{"@type":"Answer","text":"نعم. نقدم ترجمة وترجمة الملصقات والعبوات والنشرات الدوائية إلى العربية، مع مراعاة المصطلحات ومراجع السوق المستهدف. أما التسجيل والمراجعة الفنية والموافقة فتعود إلى الجهات المختصة والمسؤولين الفنيين."}},{"@type":"Question","name":"هل تضمن الترجمة موافقة الهيئة السعودية أو جهة أخرى؟","acceptedAnswer":{"@type":"Answer","text":"لا. تساعد الترجمة على عرض المحتوى بوضوح، لكنها لا تحل محل المراجعة الفنية أو تسجيل المنتج أو الشهادة أو قرار الجهة المختصة."}}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
 <div class="topbar"><div class="wrap">
 <span data-ar="ترجمة وخدمات لغوية متخصصة بين العربية والبرتغالية للأفراد والشركات" data-pt="Tradução e localização entre português e árabe para pessoas e empresas">ترجمة وخدمات لغوية متخصصة بين العربية والبرتغالية للأفراد والشركات</span>
 <span data-ar="خدمة عن بُعد في جميع أنحاء البرازيل" data-pt="Atendimento remoto em todo o Brasil">خدمة عن بُعد في جميع أنحاء البرازيل</span>
 </div></div>
 <header><div class="wrap hrow">
 <a aria-label="YallaConecta" class="logo" href="#top"><img alt="YallaConecta" height="44" src="../logo-transparent.webp" width="134"/></a>
-<nav class="main">
+<nav class="main" aria-label="التنقل الرئيسي">
 <a data-ar="جسران" data-pt="Duas pontes" href="#pontes">جسران</a>
 <a data-ar="خدماتنا" data-pt="Serviços" href="#servicos">خدماتنا</a>
 <a data-ar="المستندات" data-pt="Documentos" href="#documentos">المستندات</a>
@@ -309,6 +322,18 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
 <a data-ar="الشركاء" data-pt="Parceiros" href="#parceiros">الشركاء</a>
 <a data-ar="تواصل" data-pt="Contato" href="#contato">تواصل</a>
 </nav>
+<details class="mobile-menu">
+<summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-ar="القائمة" data-pt="Menu">القائمة</span></summary>
+<nav aria-label="التنقل عبر الهاتف">
+<a data-ar="جسران" data-pt="Duas pontes" href="#pontes">جسران</a>
+<a data-ar="خدماتنا" data-pt="Serviços" href="#servicos">خدماتنا</a>
+<a data-ar="المستندات" data-pt="Documentos" href="#documentos">المستندات</a>
+<a data-ar="الملصقات" data-pt="Rótulos" href="#rotulos">الملصقات</a>
+<a data-ar="الشراكات" data-pt="Parcerias" href="#parceiros">الشراكات</a>
+<a data-ar="المترجمون الشركاء" data-pt="Tradutores parceiros" href="../portal-tradutor.html">المترجمون الشركاء</a>
+<a data-ar="تواصل" data-pt="Contato" href="#contato">تواصل</a>
+</nav>
+</details>
 <div class="hactions">
 <div aria-label="Idioma" class="langsw" role="group">
 <button class="" id="b-pt" onclick="setLang('pt')" type="button"><span aria-hidden="true">🇧🇷</span> PT</button>
@@ -319,6 +344,7 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
 </div>
 </div></header>
 <aside class="partner-banner" aria-label="شبكة المترجمين الشركاء"><div class="wrap"><p data-ar="هل تعمل في الترجمة؟ كن شريكًا لنا في يلا كونيكتا." data-pt="Você é tradutor? Seja nosso parceiro na YallaConecta.">هل تعمل في الترجمة؟ كن شريكًا لنا في يلا كونيكتا.</p><a href="../portal-tradutor.html" data-ar="انضم إلينا" data-pt="Quero participar">انضم إلينا</a></div></aside>
+<main id="main-content" tabindex="-1">
 
 <section class="hero" id="top"><div class="wrap hero-grid">
 <div>
@@ -617,6 +643,7 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
 <!-- Secao "Quem conduz": reestruturada para foco institucional, nao so pessoal -->
 <!-- Livro em breve -->
 <!-- Cidadania brasileira -->
+</main>
 <footer><div class="wrap"><p style="margin:0 0 14px"><a href="../" hreflang="pt-BR" lang="pt-BR" style="color:inherit">Português: tradução juramentada árabe-português</a></p><p class="foot-svc" style="margin:0 0 14px"><a data-ar="الترجمة المحلَّفة" data-pt="Tradução juramentada" href="../traducao-juramentada-arabe.html">الترجمة المحلَّفة</a><a data-ar="الترجمة المعتمدة" data-pt="Tradução certificada" href="../traducao-certificada-arabe.html">الترجمة المعتمدة</a><a data-ar="الملصقات والتصدير" data-pt="Rótulos e exportação" href="../traducao-arabe-exportacao.html">الملصقات والتصدير</a><a data-ar="الترجمة الشفوية" data-pt="Interpretação" href="../interpretacao-arabe-portugues.html">الترجمة الشفوية</a><a data-ar="ساو باولو" data-pt="São Paulo" href="../tradutor-juramentado-arabe-sao-paulo.html">ساو باولو</a><a data-ar="فوز دو إيغواسو" data-pt="Foz do Iguaçu" href="../tradutor-juramentado-arabe-foz-do-iguacu.html">فوز دو إيغواسو</a></p>
 <div class="fgrid">
 <div>
@@ -702,6 +729,9 @@ function sendWa(ev){
   return false;
 }
 (function(){
+  document.querySelectorAll('.mobile-menu nav a').forEach(function(link){
+    link.addEventListener('click',function(){ this.closest('.mobile-menu').open = false; });
+  });
   var saved='ar';
   if(!saved){ saved = (navigator.language||'').slice(0,2)==='ar' ? 'ar' : 'pt'; }
   document.querySelectorAll('section').forEach(function(el){ el.classList.add('reveal'); });
