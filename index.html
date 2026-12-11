@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tradução juramentada árabe-português | YallaConecta</title>
-<meta name="description" content="Tradução juramentada árabe-português em todo o Brasil. Yalla Conecta é o primeiro centro credenciado do CIMA no país, segundo o Institut du Monde Arabe.">
+<meta name="description" content="Tradução juramentada árabe-português em todo o Brasil, assinada por Tradutor Público parceiro. Tradução certificada e interpretação para pessoas e empresas.">
 <!-- Favicon YC nas cores da marca -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%274%27%20fill%3D%27%231A1A1A%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2722%27%20text-anchor%3D%27middle%27%20fill%3D%27%23CC1414%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2715%27%20font-weight%3D%27700%27%3EYC%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="icon" href="favicon.png">
@@ -16,7 +16,7 @@
 <link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/">
 <link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/">
 <meta property="og:title" content="Tradução juramentada árabe-português | YallaConecta">
-<meta property="og:description" content="Tradução juramentada árabe-português em todo o Brasil. Yalla Conecta é o primeiro centro credenciado do CIMA no país, segundo o Institut du Monde Arabe.">
+<meta property="og:description" content="Tradução juramentada árabe-português em todo o Brasil, assinada por Tradutor Público parceiro. Tradução certificada e interpretação para pessoas e empresas.">
 <meta property="og:image" content="https://yallaconecta.com/og.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -92,15 +92,27 @@ html[dir="rtl"] .btn{font-family:var(--f-ar)}
 .topbar .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(250,247,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
 .hrow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 0}
+.skip-link{position:absolute;inset-inline-start:16px;top:-60px;z-index:1000;padding:10px 14px;background:#fff;color:#1A1A1A;font-weight:700}
+.skip-link:focus{top:12px}
 .logo img{width:clamp(168px,19vw,200px);height:clamp(136px,15vw,160px);object-fit:contain;object-position:center;display:block;background:transparent;border-radius:0;border:0;box-shadow:none;padding:0}
 nav.main{display:flex;gap:24px;font-size:14.5px;font-weight:500}
 nav.main a{text-decoration:none;color:var(--petrol);opacity:.8;padding-bottom:2px;border-bottom:1px solid transparent}
 nav.main a:hover{opacity:1;border-bottom-color:var(--gold)}
+.mobile-menu{display:none;position:relative}
+.mobile-menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 11px;border:1px solid var(--hair);background:var(--paper);color:var(--petrol);font-size:14px;font-weight:600;cursor:pointer;list-style:none}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu summary svg{width:19px;height:19px;flex:none}
+.mobile-menu nav{position:absolute;top:calc(100% + 10px);inset-inline-end:0;z-index:100;width:min(86vw,360px);padding:10px;background:var(--paper);border:1px solid var(--hair);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.mobile-menu nav a{display:flex;align-items:center;min-height:46px;padding:8px 12px;color:var(--petrol);font-size:15px;text-decoration:none}
+.mobile-menu nav a+a{border-top:1px solid var(--hair)}
+.mobile-menu nav a:hover,.mobile-menu nav a:focus-visible{background:var(--sand)}
+.mobile-menu summary:focus-visible,.mobile-menu nav a:focus-visible,.skip-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hactions{display:flex;align-items:center;gap:12px}
 .langsw{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden;background:var(--paper)}
 .langsw button{border:0;background:transparent;padding:8px 13px;font-weight:600;font-size:13px;cursor:pointer;color:var(--muted);font-family:var(--f-body);letter-spacing:.06em}
 .langsw button.on{background:var(--petrol);color:#fff}
-@media(max-width:980px){nav.main{display:none}}
+@media(max-width:980px){nav.main{display:none}.mobile-menu{display:block}}
+@media(min-width:981px){.mobile-menu{display:none!important}}
 .hero{background:linear-gradient(165deg,#1A1A1A 0%,#101010 100%);color:#fff;position:relative;overflow:hidden;padding-block:clamp(72px,9vw,118px)}
 .hero::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;background:repeating-conic-gradient(from 22.5deg at 72% 50%,transparent 0deg 13deg,rgba(204,20,20,.22) 13.5deg 14deg,transparent 14.5deg 45deg),radial-gradient(circle at 72% 50%,transparent 0 92px,rgba(204,20,20,.38) 93px 94px,transparent 95px),radial-gradient(circle at 72% 50%,transparent 0 132px,rgba(204,20,20,.28) 133px 134px,transparent 135px);mask-image:linear-gradient(90deg,transparent,black 55%,transparent 95%)}html[lang=ar] .hero::before{opacity:.18}.hero::after{content:'';position:absolute;inset-inline-end:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(204,20,20,.18),transparent 65%)}
 .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:52px;align-items:center;position:relative;z-index:2}
@@ -276,6 +288,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 <script src="availability.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Pular para o conteúdo</a>
 
 <div class="topbar"><div class="wrap">
   <span data-pt="Tradução entre o português e o árabe para pessoas e empresas." data-ar="ترجمة وصياغة المحتوى بين البرتغالية والعربية للأفراد والشركات.">Tradução entre o português e o árabe para pessoas e empresas.</span>
@@ -284,7 +297,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 
 <header><div class="wrap hrow">
   <a class="logo" href="#top" aria-label="YallaConecta"><img src="logo-transparent.webp" alt="YallaConecta" width="160" height="100"></a>
-  <nav class="main">
+  <nav class="main" aria-label="Navegação principal">
     <a href="#pontes" data-pt="Duas pontes" data-ar="جسران">Duas pontes</a>
     <a href="#servicos" data-pt="Serviços" data-ar="خدماتنا">Serviços</a>
     <a href="#documentos" data-pt="Documentos" data-ar="المستندات">Documentos</a>
@@ -294,6 +307,18 @@ footer h4{letter-spacing:.04em;text-transform:none}
     <a href="portal-tradutor.html" data-pt="Tradutores" data-ar="مترجمون">Tradutores</a>
     <a href="#contato" data-pt="Contato" data-ar="تواصل">Contato</a>
   </nav>
+  <details class="mobile-menu">
+    <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span data-pt="Menu" data-ar="القائمة">Menu</span></summary>
+    <nav aria-label="Navegação móvel">
+      <a href="#pontes" data-pt="Duas pontes" data-ar="جسران">Duas pontes</a>
+      <a href="#servicos" data-pt="Serviços" data-ar="خدماتنا">Serviços</a>
+      <a href="#documentos" data-pt="Documentos" data-ar="المستندات">Documentos</a>
+      <a href="#rotulos" data-pt="Rótulos" data-ar="الملصقات">Rótulos</a>
+      <a href="#parceiros" data-pt="Parcerias" data-ar="الشراكات">Parcerias</a>
+      <a href="portal-tradutor.html" data-pt="Tradutores parceiros" data-ar="المترجمون الشركاء">Tradutores parceiros</a>
+      <a href="#contato" data-pt="Contato" data-ar="تواصل">Contato</a>
+    </nav>
+  </details>
   <div class="hactions">
     <div class="langsw" role="group" aria-label="Idioma">
       <button type="button" id="b-pt" class="on" onclick="setLang('pt')">PT</button>
@@ -304,7 +329,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 </div></header>
 <aside class="partner-banner" aria-label="Rede de tradutores parceiros"><div class="wrap"><p data-pt="Você é tradutor? Seja nosso parceiro na YallaConecta." data-ar="هل تعمل في الترجمة؟ كن شريكًا لنا في يلا كونيكتا.">Você é tradutor? Seja nosso parceiro na YallaConecta.</p><a href="portal-tradutor.html" data-pt="Quero participar" data-ar="انضم إلينا">Quero participar</a></div></aside>
 
-
+<main id="main-content" tabindex="-1">
 <section class="hero" id="top"><div class="wrap hero-grid">
   <div>
     <!-- Texto decorativo arabe: visivel em PT como acento visual; ocultado em AR (pagina ja esta em arabe) -->
@@ -612,6 +637,7 @@ footer h4{letter-spacing:.04em;text-transform:none}
 
 
 
+</main>
 <footer><div class="wrap"><p style="margin:0 0 14px"><a href="ar/" lang="ar" hreflang="ar" style="color:inherit">العربية: ترجمة محلفة عربي-برتغالي</a></p>
   <div class="fgrid">
     <div>
@@ -698,6 +724,9 @@ function sendWa(ev){
   return false;
 }
 (function(){
+  document.querySelectorAll('.mobile-menu nav a').forEach(function(link){
+    link.addEventListener('click',function(){ this.closest('.mobile-menu').open = false; });
+  });
   var saved=null; try{ saved = localStorage.getItem('yc-lang'); }catch(e){}
   if(!saved){ saved = (navigator.language||'').slice(0,2)==='ar' ? 'ar' : 'pt'; }
   if(saved==='ar') setLang('ar');
