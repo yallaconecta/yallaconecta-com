@@ -1,4 +1,4 @@
-// YallaConecta — status de atendimento online.
+// YallaConecta , status de atendimento online.
 // Abertura: Seg-Sex 10h-18h, Sab 11h-15h (horário de Brasília, America/Sao_Paulo).
 // Fechado: domingo. O estado "open/closed" é reavaliado no load da página.
 (function () {
