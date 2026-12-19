@@ -223,6 +223,8 @@ footer li{margin-bottom:9px}
 <link rel="stylesheet" href="assets/yalla-refinement.css">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png?v=17">
 <link rel="stylesheet" href="/assets/yalla-sector-surfaces.css?v=17">
+<link rel="stylesheet" href="/assets/yalla-accessible-surfaces.css?v=18">
+<script src="/assets/yalla-accessible-tabs.js?v=18" defer></script>
 </head>
 <body>
 <header><div class="wrap hrow">
@@ -427,6 +429,7 @@ function setLang(l){
   try{ localStorage.setItem('yc-lang', l); }catch(e){}
 }
 function setTab(i){
+  document.dispatchEvent(new Event('yc:tabchange'));
   document.querySelectorAll('.tabs .tab').forEach(function(b,n){ b.className = n===i ? 'tab on' : 'tab'; });
   for(var n=0;n<3;n++){ document.getElementById('tab'+n).hidden = (n!==i); }
 }
