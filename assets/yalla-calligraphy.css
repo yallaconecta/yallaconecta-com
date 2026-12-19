@@ -1,0 +1,83 @@
+/* Original AI-generated architectural imagery with live, selectable Arabic lettering. */
+.hero {
+  isolation: isolate;
+  background: linear-gradient(145deg,#252222,#101010);
+}
+.hero::after {
+  --yc-flip: 1;
+  content: "";
+  position: absolute;
+  inset: -2%;
+  z-index: -1;
+  pointer-events: none;
+  background: url("./mosque-arches.webp") center right / cover no-repeat;
+  -webkit-mask-image: linear-gradient(90deg,transparent 15%,rgba(0,0,0,.2) 43%,#000 100%);
+  mask-image: linear-gradient(90deg,transparent 15%,rgba(0,0,0,.2) 43%,#000 100%);
+  opacity: .8;
+  animation: yc-architecture-drift 32s ease-in-out infinite alternate;
+}
+html[dir="rtl"] .hero::after {
+  --yc-flip: -1;
+  background-position: center right;
+  -webkit-mask-image: linear-gradient(270deg,transparent 15%,rgba(0,0,0,.2) 43%,#000 100%);
+  mask-image: linear-gradient(270deg,transparent 15%,rgba(0,0,0,.2) 43%,#000 100%);
+}
+@keyframes yc-architecture-drift {
+  from { transform: scaleX(var(--yc-flip)) scale(1.01) translateX(0); }
+  to { transform: scaleX(var(--yc-flip)) scale(1.055) translateX(-.7%); }
+}
+.yc-calligraphy {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: clamp(230px,30vw,390px);
+  padding: 36px 18px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background: #211b19;
+}
+.yc-calligraphy::before, .yc-calligraphy::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.yc-calligraphy::before {
+  background: url("./courtyard.webp") center 53% / cover no-repeat;
+  animation: yc-courtyard-drift 42s ease-in-out infinite alternate;
+}
+.yc-calligraphy::after {
+  background: linear-gradient(90deg,rgba(16,13,12,.57),rgba(16,13,12,.64),rgba(16,13,12,.57));
+}
+.yc-calligraphy .yc-script {
+  font-family: "Aref Ruqaa", "Amiri", Georgia, serif;
+  font-size: clamp(42px,7vw,100px);
+  font-weight: 700;
+  line-height: 1.65;
+  letter-spacing: 0;
+  direction: rtl;
+  margin: 0;
+  text-shadow: 0 2px 18px rgba(0,0,0,.4);
+}
+.yc-calligraphy .yc-caption {
+  color: #f4e9df;
+  font-size: clamp(15px,2vw,19px);
+  margin: 0;
+  line-height: 1.6;
+}
+.authority-calligraphy { display: none; }
+@keyframes yc-courtyard-drift {
+  from { transform: scale(1.02) translateX(-.5%); }
+  to { transform: scale(1.08) translateX(.5%); }
+}
+@media (max-width:700px) {
+  .hero::after { opacity: .5; }
+  .yc-calligraphy { min-height: 220px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero::after, .yc-calligraphy::before { animation: none; transform: none; }
+  html[dir="rtl"] .hero::after { transform: scaleX(-1); }
+}
