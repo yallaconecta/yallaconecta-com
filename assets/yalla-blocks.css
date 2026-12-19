@@ -1,0 +1,45 @@
+/* Section surfaces and motion for the YallaConecta editions. */
+:root{--yc-soft:#f2eeea;--yc-warm:#e9e3df;--yc-paper:#fff;--yc-red:#a61016;--yc-ink:#1a1a1a}
+#cidades{background:var(--yc-soft)}
+#pontes,#bridges,#rotulos,#labels,#cidadania{background:var(--yc-paper)}
+#servicos,#services,#como,#process{background:var(--yc-soft)}
+#guias,#guides{background:var(--yc-warm);color:var(--yc-ink)}
+#guias h2,#guias h3,#guides h2,#guides h3{color:var(--yc-ink)}
+#guias .eyebrow,#guides .eyebrow{color:var(--yc-red)}
+#guias .card,#guides .card{background:#fff;border-color:#d6ccc6;color:var(--yc-ink)}
+#guias .card p,#guides .card p,#guias .lead,#guides .lead{color:#514946}
+#guias a,#guides a{color:var(--yc-red)}
+.business-shortcuts{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+.business-shortcuts a{display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border:1px solid #817773;border-radius:6px;color:#fff;background:rgba(255,255,255,.07);font-size:14px;font-weight:600;text-decoration:none;transition:background .2s,transform .2s,border-color .2s}
+.business-shortcuts a:hover{background:#34302e;border-color:#fff;transform:translateY(-2px)}
+.service-note{margin:20px 0 0;padding:15px 18px;border-inline-start:3px solid var(--yc-red);background:rgba(255,255,255,.75);color:#342e2b;max-width:78ch;border-radius:0 5px 5px 0}
+.btn,.chip,.partner-logo-card,.partner-logo-card img,.card,.seal,.business-shortcuts a{transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,border-color .22s ease}
+.chip:hover,.seal:hover{transform:translateY(-2px)}
+.partner-logo-card{background:#fff;border:1px solid #d8cfca;overflow:hidden}
+.partner-logo-card:hover{border-color:var(--yc-red);box-shadow:0 12px 30px rgba(46,28,24,.12)}
+.partner-logo-card:hover img{transform:scale(1.035)}
+.partner-logo-card:focus-within{outline:3px solid var(--yc-red);outline-offset:3px}
+.language-help{margin:10px 0 0;color:#514946;font-size:14px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.btn,.chip,.partner-logo-card,.partner-logo-card img,.card,.seal,.business-shortcuts a{transition:none!important;animation:none!important;transform:none!important}}
+
+@media(max-width:700px){
+ header .hrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding-block:6px}
+ header .hrow>.logo{justify-self:start}
+ header .hrow>.logo img{width:100px;height:72px;object-fit:contain}
+ header .hrow>.mobile-menu{justify-self:end}
+ header .hrow>.hactions{grid-column:1/-1;justify-content:space-between;gap:8px;min-width:0}
+ header .hactions .btn{min-height:40px;padding:8px 12px}
+ header .langsw button,header .langsw a{padding:8px 9px}
+ section{scroll-margin-top:145px}
+}
+@keyframes yc-logo-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.partner-logos:not(.reveal) .partner-logo-card{animation:yc-logo-in .5s ease both}
+.partner-logos:not(.reveal) .partner-logo-card:nth-child(2n){animation-delay:.08s}
+@media(prefers-reduced-motion:reduce){.partner-logos:not(.reveal) .partner-logo-card{animation:none!important}}
+html[lang="en"] .mobile-menu{display:none;position:relative}
+html[lang="en"] .mobile-menu summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid #c9c1bb;border-radius:6px;color:#242121;background:#faf8f5}
+html[lang="en"] .mobile-menu summary svg{width:20px;height:20px}
+html[lang="en"] .mobile-menu nav{position:absolute;inset-inline-end:0;top:100%;z-index:50;min-width:190px;padding:8px;background:#fff;border:1px solid #d8cfca;box-shadow:0 8px 24px #0002}
+html[lang="en"] .mobile-menu nav a{display:block;padding:8px;color:#262121;text-decoration:none}
+@media(max-width:700px){html[lang="en"] header .mobile-menu{display:block}html[lang="en"] header .main{display:none}}

@@ -221,6 +221,7 @@ footer li{margin-bottom:9px}
 .pillar{opacity:0;animation:portal-card-in .65s ease forwards}.pillar:nth-child(2){animation-delay:.12s}.pillar:nth-child(3){animation-delay:.24s}@keyframes portal-card-in{to{opacity:1}}@media(prefers-reduced-motion:reduce){.pillar{opacity:1;animation:none}}
 </style>
   <link rel="stylesheet" href="/assets/whatsapp-float.css">
+<link rel="stylesheet" href="assets/yalla-blocks.css">
 </head>
 <body>
 <header><div class="wrap hrow">
@@ -288,7 +289,7 @@ footer li{margin-bottom:9px}
     <div class="rule"></div>
     <div class="eyebrow" data-pt="Cadastro" data-ar="التسجيل">Cadastro</div>
     <h2 class="narrow" data-pt="Cadastro de tradutor parceiro" data-ar="تسجيل المترجم الشريك">Cadastro de tradutor parceiro</h2>
-    <p style="margin-top:12px;color:#4a5b61;max-width:70ch" data-pt="Destinado a tradutores públicos e intérpretes comerciais (juramentados) com matrícula ativa na Junta Comercial, em qualquer idioma." data-ar="التسجيل مخصص للمترجمين العموميين والمترجمين الفوريين المحلّفين المقيّدين في غرفة التجارة، بأي لغة.">Destinado a tradutores públicos e intérpretes comerciais (juramentados) com matrícula ativa na Junta Comercial, em qualquer idioma.</p>
+    <p style="margin-top:12px;color:#4a5b61;max-width:70ch" data-pt="Faça parte da rede. Buscamos tradutores públicos com matrícula ativa na Junta Comercial, especialmente de árabe e português. Outros idiomas são bem-vindos." data-ar="انضم إلى الشبكة. نرحّب بالمترجمين العموميين المسجّلين لدى غرفة التجارة، وخصوصًا في العربية والبرتغالية، وكذلك في اللغات الأخرى.">Faça parte da rede. Buscamos tradutores públicos com matrícula ativa na Junta Comercial, especialmente de árabe e português. Outros idiomas são bem-vindos.</p>
   </div>
 
   <form id="f-tradutor" class="card reveal" novalidate style="margin-top:30px;padding:28px" autocomplete="on">
@@ -306,10 +307,6 @@ footer li{margin-bottom:9px}
         <input type="tel" name="telefone" id="f-tel" autocomplete="tel" inputmode="tel" placeholder="(41) 99999-9999" required>
         <span class="err"></span></label>
 
-      <label class="f-field"><span data-pt="CPF ou CNPJ *" data-ar="CPF أو CNPJ *">CPF ou CNPJ *</span>
-        <input type="text" name="documento" id="f-doc" inputmode="numeric" placeholder="000.000.000-00" required>
-        <span class="err"></span></label>
-
       <label class="f-field"><span data-pt="Número de matrícula na Junta Comercial *" data-ar="رقم القيد في غرفة التجارة *">Número de matrícula na Junta Comercial *</span>
         <input type="text" name="matricula" id="f-matricula" required>
         <span class="err"></span></label>
@@ -321,9 +318,7 @@ footer li{margin-bottom:9px}
         </select>
         <span class="err"></span></label>
 
-      <label class="f-field full"><span data-pt="Par de idiomas de especialidade *" data-ar="أزواج اللغات التي تتخصص فيها *">Par de idiomas de especialidade *</span>
-        <input type="text" name="idiomas" id="f-idiomas" placeholder="Ex.: Inglês ↔ Português, Árabe ↔ Português" required>
-        <span class="err"></span></label>
+      <fieldset class="fset full"><legend data-pt="Par de idiomas obrigatório" data-ar="زوج اللغات مطلوب">Par de idiomas obrigatório</legend><div class="form-grid"><label class="f-field"><span data-pt="Idioma de origem *" data-ar="لغة المصدر *">Idioma de origem *</span><select id="f-idioma-origem" required><option value="" data-pt="Selecione" data-ar="اختر">Selecione</option><option value="Português" data-pt="Português" data-ar="البرتغالية">Português</option><option value="Árabe" data-pt="Árabe" data-ar="العربية">Árabe</option><option value="Inglês" data-pt="Inglês" data-ar="الإنجليزية">Inglês</option><option value="Espanhol" data-pt="Espanhol" data-ar="الإسبانية">Espanhol</option><option value="Francês" data-pt="Francês" data-ar="الفرنسية">Francês</option><option value="Italiano" data-pt="Italiano" data-ar="الإيطالية">Italiano</option><option value="Alemão" data-pt="Alemão" data-ar="الألمانية">Alemão</option><option value="Outro" data-pt="Outro" data-ar="لغة أخرى">Outro</option></select><span class="err"></span></label><label class="f-field"><span data-pt="Idioma de destino *" data-ar="لغة الهدف *">Idioma de destino *</span><select id="f-idioma-destino" required><option value="" data-pt="Selecione" data-ar="اختر">Selecione</option><option value="Português" data-pt="Português" data-ar="البرتغالية">Português</option><option value="Árabe" data-pt="Árabe" data-ar="العربية">Árabe</option><option value="Inglês" data-pt="Inglês" data-ar="الإنجليزية">Inglês</option><option value="Espanhol" data-pt="Espanhol" data-ar="الإسبانية">Espanhol</option><option value="Francês" data-pt="Francês" data-ar="الفرنسية">Francês</option><option value="Italiano" data-pt="Italiano" data-ar="الإيطالية">Italiano</option><option value="Alemão" data-pt="Alemão" data-ar="الألمانية">Alemão</option><option value="Outro" data-pt="Outro" data-ar="لغة أخرى">Outro</option></select><span class="err"></span></label><label class="f-field full" id="other-origin" hidden><span data-pt="Informe o idioma de origem *" data-ar="اذكر لغة المصدر *">Informe o idioma de origem *</span><input id="f-outro-origem" type="text" maxlength="80"><span class="err"></span></label><label class="f-field full" id="other-destination" hidden><span data-pt="Informe o idioma de destino *" data-ar="اذكر لغة الهدف *">Informe o idioma de destino *</span><input id="f-outro-destino" type="text" maxlength="80"><span class="err"></span></label></div><p class="language-help" data-pt="Escolha dois idiomas diferentes. Para outros idiomas, selecione Outro e informe o nome." data-ar="اختر لغتين مختلفتين. للغات الأخرى اختر «لغة أخرى» واكتب اسمها.">Escolha dois idiomas diferentes. Para outros idiomas, selecione Outro e informe o nome.</p></fieldset>
 
       <fieldset class="fset full" id="f-tipos">
         <legend data-pt="Tipo de tradução que realiza *" data-ar="نوع الترجمة التي تقدّمها *">Tipo de tradução que realiza *</legend>
@@ -334,27 +329,6 @@ footer li{margin-bottom:9px}
           <label><input type="checkbox" name="tipo" value="Literária"> <span data-pt="Literária" data-ar="أدبية">Literária</span></label>
         </div>
         <span class="err" id="err-tipo"></span>
-      </fieldset>
-
-      <fieldset class="fset full">
-        <legend data-pt="Endereço profissional / conjunto comercial *" data-ar="العنوان المهني / المكتب *">Endereço profissional / conjunto comercial *</legend>
-        <div class="form-grid" style="margin-top:6px">
-          <label class="f-field full"><span data-pt="Logradouro *" data-ar="الشارع *">Logradouro *</span>
-            <input type="text" name="logradouro" id="f-logr" autocomplete="address-line1" required><span class="err"></span></label>
-          <label class="f-field"><span data-pt="Número *" data-ar="الرقم *">Número *</span>
-            <input type="text" name="numero" id="f-num" required><span class="err"></span></label>
-          <label class="f-field"><span data-pt="Sala / conjunto" data-ar="الغرفة / المكتب">Sala / conjunto</span>
-            <input type="text" name="complemento" id="f-compl"></label>
-          <label class="f-field"><span data-pt="CEP *" data-ar="الرمز البريدي *">CEP *</span>
-            <input type="text" name="cep" id="f-cep" inputmode="numeric" placeholder="00000-000" required><span class="err"></span></label>
-          <label class="f-field"><span data-pt="Cidade *" data-ar="المدينة *">Cidade *</span>
-            <input type="text" name="cidade" id="f-cidade" required><span class="err"></span></label>
-          <label class="f-field"><span data-pt="Estado (UF) *" data-ar="الولاية (UF) *">Estado (UF) *</span>
-            <select name="uf_end" id="f-ufend" required>
-              <option value="" data-pt="Selecione" data-ar="اختر">Selecione</option>
-              <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option>
-            </select><span class="err"></span></label>
-        </div>
       </fieldset>
 
       <label class="f-field full"><span data-pt="Link para perfil profissional (opcional)" data-ar="رابط الملف المهني (اختياري)">Link para perfil profissional (opcional)</span>
@@ -376,7 +350,7 @@ footer li{margin-bottom:9px}
       <button type="submit" class="btn btn-dark" id="f-enviar"><span data-pt="Enviar cadastro" data-ar="إرسال التسجيل">Enviar cadastro</span></button>
     </div>
     <div id="form-msg" class="form-msg" hidden role="status" style="margin-top:18px"></div>
-    <p style="margin-top:18px;font-size:.85rem;color:#5b6b73" data-pt="Seus dados (incluindo CPF e endereço) não são publicados no site. Use-os apenas para avaliação e contato sobre a parceria." data-ar="بياناتك (بما فيها CPF والعنوان) لا تُنشر في الموقع. تُستخدم فقط لتقييم الشراكة والتواصل بشأنها.">Seus dados (incluindo CPF e endereço) não são publicados no site. Use-os apenas para avaliação e contato sobre a parceria.</p>
+    <p style="margin-top:18px;font-size:.85rem;color:#5b6b73" data-pt="Os dados informados serão incluídos em uma mensagem de WhatsApp para avaliação da parceria. Você pode revisar a mensagem antes de enviá-la." data-ar="ستُدرج البيانات في رسالة واتساب لتقييم الشراكة. يمكنك مراجعة الرسالة قبل إرسالها.">Os dados informados serão incluídos em uma mensagem de WhatsApp para avaliação da parceria. Você pode revisar a mensagem antes de enviá-la.</p>
   </form>
 </div></section>
 
@@ -543,18 +517,7 @@ setLang = function(l){ _setLangBase(l); applyPlaceholders(); };
 applyPlaceholders();
 
 /* máscaras leves: só formatam, a validação continua exigindo os dígitos corretos */
-document.getElementById('f-doc').addEventListener('input', function(e){
-  var d = e.target.value.replace(/\D/g, '').slice(0, 14);
-  if (d.length <= 11) {
-    e.target.value = d.replace(/(\d{3})(\d{3})?(\d{3})?(\d{1,2})?/, function(_, a, b, c, dd){
-      return [a, b, c].filter(Boolean).join('.') + (dd ? '-' + dd : '');
-    });
-  } else {
-    e.target.value = d.replace(/(\d{2})(\d{3})?(\d{3})?(\d{4})?(\d{1,2})?/, function(_, a, b, c, dd, ee){
-      return [a, b, c].filter(Boolean).join('.') + (dd ? '/' + dd : '') + (ee ? '-' + ee : '');
-    });
-  }
-});
+
 
 function setFieldError(input, message){
   var wrap = input.closest('.f-field') || input.closest('fieldset');
@@ -582,21 +545,10 @@ function validateForm(form){
     ['f-nome', function(v){ return v.trim().length >= 5 ? '' : txt('req'); }],
     ['f-email', function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : txt('email'); }],
     ['f-tel', function(v){ var d = v.replace(/\D/g, ''); return (d.length === 10 || d.length === 11) ? '' : txt('tel'); }],
-    ['f-doc', function(v){
-      var d = v.replace(/\D/g, '');
-      if (!d) return txt('req');
-      if (d.length === 11) return validCPF(d) ? '' : txt('doc');
-      if (d.length === 14) return validCNPJ(d) ? '' : txt('doc');
-      return txt('doc');
-    }],
     ['f-matricula', function(v){ return (/\d/.test(v) && v.trim().length >= 3) ? '' : txt('matric'); }],
     ['f-ufjunta', function(v){ return v ? '' : txt('req'); }],
-    ['f-idiomas', function(v){ return v.trim().length >= 3 ? '' : txt('req'); }],
-    ['f-logr', function(v){ return v.trim() ? '' : txt('req'); }],
-    ['f-num', function(v){ return v.trim() ? '' : txt('req'); }],
-    ['f-cep', function(v){ return v.replace(/\D/g, '').length === 8 ? '' : txt('cep'); }],
-    ['f-cidade', function(v){ return v.trim() ? '' : txt('req'); }],
-    ['f-ufend', function(v){ return v ? '' : txt('req'); }]
+    ['f-idioma-origem', function(v){ return v ? '' : txt('req'); }],
+    ['f-idioma-destino', function(v){ return v ? '' : txt('req'); }],
   ];
   fields.forEach(function(item){
     var el = document.getElementById(item[0]);
@@ -604,6 +556,19 @@ function validateForm(form){
     setFieldError(el, msg);
     if (msg) { ok = false; if (!first) first = el; }
   });
+  var origem = document.getElementById('f-idioma-origem'), destino = document.getElementById('f-idioma-destino');
+  var outroA = document.getElementById('f-outro-origem'), outroB = document.getElementById('f-outro-destino');
+  [ [origem, outroA], [destino, outroB] ].forEach(function(pair){
+    if (pair[0].value === 'Outro' && !pair[1].value.trim()) {
+      setFieldError(pair[1], txt('req')); ok = false; if (!first) first = pair[1];
+    } else { setFieldError(pair[1], ''); }
+  });
+  var a = (origem.value === 'Outro' ? outroA.value : origem.value).trim().toLowerCase();
+  var b = (destino.value === 'Outro' ? outroB.value : destino.value).trim().toLowerCase();
+  if (a && a === b) {
+    setFieldError(destino, isAr() ? 'اختر لغتين مختلفتين.' : 'Escolha dois idiomas diferentes.');
+    ok = false; if (!first) first = destino;
+  }
   var tipos = form.querySelectorAll('input[name="tipo"]:checked');
   var tipoMsg = tipos.length ? '' : txt('tipo');
   setFieldError(document.querySelector('#f-tipos input'), tipoMsg);
@@ -619,14 +584,28 @@ function validateForm(form){
   return ok;
 }
 
+function updateOtherLanguage(){
+  [ ['f-idioma-origem','other-origin','f-outro-origem'], ['f-idioma-destino','other-destination','f-outro-destino'] ].forEach(function(ids){
+    var show = document.getElementById(ids[0]).value === 'Outro';
+    document.getElementById(ids[1]).hidden = !show;
+    document.getElementById(ids[2]).required = show;
+  });
+}
+document.getElementById('f-idioma-origem').addEventListener('change', updateOtherLanguage);
+document.getElementById('f-idioma-destino').addEventListener('change', updateOtherLanguage);
+function languagePair(){
+  var a = document.getElementById('f-idioma-origem').value;
+  var b = document.getElementById('f-idioma-destino').value;
+  return (a === 'Outro' ? document.getElementById('f-outro-origem').value.trim() : a) + ' ↔ ' +
+    (b === 'Outro' ? document.getElementById('f-outro-destino').value.trim() : b);
+}
 document.getElementById('f-tradutor').addEventListener('submit', function(ev){
   ev.preventDefault();
   var form = ev.target;
   if (form.website && form.website.value) return; /* campo armadilha para robôs */
   if (!validateForm(form)) { showMsg('warn', 'review'); return; }
 
-  // Envio seguro via WhatsApp: evita servidor externo e cumpre LGPD
-  // (o tradutor escolhe o que enviar; nada sai da página antes disso).
+  // O profissional revisa a mensagem antes de enviá-la pelo WhatsApp.
   var get = function(id){ var el = form.querySelector('#'+id); return el ? (el.value || '').trim() : ''; };
   var tipos = Array.prototype.filter.call(form.querySelectorAll('input[name="tipo"]:checked'), function(x){return x;})
                    .map(function(x){ return x.value; }).join(', ');
@@ -636,12 +615,9 @@ document.getElementById('f-tradutor').addEventListener('submit', function(ev){
     'الاسم: ' + get('f-nome'),
     'البريد الإلكتروني: ' + get('f-email'),
     'الهاتف: ' + get('f-tel'),
-    'CPF/CNPJ: ' + get('f-doc'),
     'رقم القيد: ' + get('f-matricula'),
-    'زوج اللغات: ' + get('f-idiomas'),
+    'زوج اللغات: ' + languagePair(),
     'ولاية القيد: ' + get('f-ufjunta'),
-    'العنوان: ' + get('f-logr') + ', ' + get('f-num') + (get('f-compl') ? ' - ' + get('f-compl') : '') + ', ' + get('f-cidade') + '/' + get('f-ufend') + ', CEP ' + get('f-cep'),
-    'الرمز البريدي: ' + get('f-cep'),
     'نوع الترجمة: ' + tipos,
     'ملاحظات: ' + get('f-msg')
   ] : [
@@ -649,12 +625,9 @@ document.getElementById('f-tradutor').addEventListener('submit', function(ev){
     'Nome: ' + get('f-nome'),
     'E-mail: ' + get('f-email'),
     'Telefone: ' + get('f-tel'),
-    'CPF/CNPJ: ' + get('f-doc'),
     'Matrícula: ' + get('f-matricula'),
-    'Par de idiomas: ' + get('f-idiomas'),
+    'Par de idiomas: ' + languagePair(),
     'UF da Junta: ' + get('f-ufjunta'),
-    'Endereço: ' + get('f-logr') + ', ' + get('f-num') + (get('f-compl') ? ' - ' + get('f-compl') : '') + ', ' + get('f-cidade') + '/' + get('f-ufend') + ', CEP ' + get('f-cep'),
-    'CEP: ' + get('f-cep'),
     'Tipo de tradução: ' + tipos,
     'Observações: ' + get('f-msg')
   ];
