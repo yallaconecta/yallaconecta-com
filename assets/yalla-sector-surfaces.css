@@ -1,0 +1,79 @@
+/* Compact, distinct surfaces for the YallaConecta service areas. */
+:root {
+  --yc-surface-ivory: #f2efeb;
+  --yc-surface-rose: #f2e7e5;
+  --yc-surface-stone: #e7e3df;
+  --yc-surface-charcoal: #202020;
+  --yc-surface-wine: #302324;
+}
+.hero { padding-block: clamp(48px, 6vw, 86px); }
+main section:not(.hero), .authority-section, .partner-companies, .cta-band {
+  padding-block: clamp(30px, 4.4vw, 62px);
+}
+#cidades, #cidadania, #education { background-color: var(--yc-surface-stone); }
+#pontes, #bridges, #como, #process { background-color: var(--yc-surface-ivory); }
+#servicos, #services, #duvidas, #faq { background-color: #ebe6e3; }
+#rotulos, #labels {
+  background-color: var(--yc-surface-rose);
+  background-image: linear-gradient(90deg,rgba(242,231,229,.98),rgba(242,231,229,.90)),
+    url("./courtyard.webp");
+  background-position: center;
+  background-size: cover;
+}
+#documentos, #documents, #livro, #quem {
+  background-color: var(--yc-surface-charcoal);
+  background-image: linear-gradient(100deg,rgba(32,32,32,.97),rgba(32,32,32,.88)),
+    url("./mosque-arches.webp");
+  background-position: center;
+  background-size: cover;
+}
+#validade, #guias { background-color: var(--yc-surface-wine); }
+.authority-section, .partner-companies, #parceiros, #partners {
+  background-color: var(--yc-surface-ivory);
+}
+#contato, 
+#contato-tradutor, #compromissos { background-color: #202020; }
+
+main .reveal { scroll-margin-top: 110px; }
+main section .wrap > .reveal:first-child { margin-bottom: clamp(16px,2.3vw,32px); }
+.card, .seal, .partner-logo-card {
+  transition: transform .28s cubic-bezier(.22,1,.36,1), box-shadow .28s ease, border-color .2s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  .card:hover, .seal:hover, .partner-logo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(20,15,15,.13);
+  }
+}
+@media (max-width:700px) {
+  .hero { padding-block: 38px; }
+  main section:not(.hero), .authority-section, .partner-companies, .cta-band {
+    padding-block: 30px;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .card, .seal, .partner-logo-card { transition: none; transform: none; }
+}
+/* A quiet architectural texture carries through the remaining editorial areas. */
+#cidades, #cidadania, #education {
+  background-image: linear-gradient(110deg,rgba(231,227,223,.99),rgba(231,227,223,.93)), url("./courtyard.webp");
+  background-size: cover;
+  background-position: center;
+}
+#pontes, #bridges, #como, #process, #servicos, #services, #duvidas, #faq {
+  background-image: linear-gradient(100deg,rgba(239,234,231,.99),rgba(239,234,231,.94)), url("./mosque-arches.webp");
+  background-size: cover;
+  background-position: center;
+}
+#validade, #guias, .authority-section, .partner-companies {
+  background-image: linear-gradient(100deg,rgba(236,230,226,.97),rgba(236,230,226,.92)), url("./courtyard.webp");
+  background-size: cover;
+  background-position: center;
+}
+#validade.sec-dark, #guias.sec-dark {
+  background-image: linear-gradient(100deg,rgba(43,33,34,.99),rgba(43,33,34,.92)), url("./courtyard.webp");
+}
+#education.sec-dark, #cidadania.sec-dark {
+  background-color: var(--yc-surface-charcoal);
+  background-image: linear-gradient(105deg,rgba(32,32,32,.99),rgba(32,32,32,.93)), url("./courtyard.webp");
+}
