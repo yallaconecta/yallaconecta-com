@@ -311,6 +311,8 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
 <link rel="stylesheet" href="assets/yalla-calligraphy.css">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png?v=17">
 <link rel="stylesheet" href="/assets/yalla-sector-surfaces.css?v=17">
+<link rel="stylesheet" href="/assets/yalla-accessible-surfaces.css?v=18">
+<script src="/assets/yalla-accessible-tabs.js?v=18" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
@@ -403,6 +405,7 @@ footer .logo img{background:#fff!important;padding:10px!important;border-radius:
     <h2 class="narrow" data-pt="Do Brasil ao mundo árabe, e do mundo árabe ao Brasil." data-ar="من البرازيل إلى العالم العربي، ومن العالم العربي إلى البرازيل.">Do Brasil ao mundo árabe, e do mundo árabe ao Brasil.</h2>
     <p class="lead" style="margin-top:20px" data-pt="Uma certidão emitida em Aleppo pode ser apresentada no Brasil; um contrato brasileiro pode ser preparado para uma negociação em Riade. Cada projeto começa com a identificação do público e do uso do documento." data-ar="يمكن تقديم شهادة صادرة في حلب لدى جهة في البرازيل، كما يمكن إعداد عقد برازيلي لمفاوضات في الرياض. يبدأ كل مشروع بتحديد الجمهور والغرض من المستند.">Uma certidão emitida em Aleppo pode ser apresentada no Brasil; um contrato brasileiro pode ser preparado para uma negociação em Riade. Cada projeto começa com a identificação do público e do uso do documento.</p>
   </div>
+<figure class="yc-landscape"><img src="/assets/brasil-architecture.webp" alt="Ilustração arquitetônica brasileira ao entardecer" loading="lazy" width="1440" height="810"></figure>
   <div class="grid g2 reveal" style="margin-top:46px">
     <!-- Primeiro card: bilíngue (PT + AR) - texto visível no idioma selecionado -->
     <div class="card">
@@ -737,6 +740,7 @@ function setLang(l){
   try{ localStorage.setItem('yc-lang', l); }catch(e){}
 }
 function setTab(i){
+  document.dispatchEvent(new Event('yc:tabchange'));
   document.querySelectorAll('.tabs .tab').forEach(function(b,n){ b.className = n===i ? 'tab on' : 'tab'; });
   for(var n=0;n<3;n++){ document.getElementById('tab'+n).hidden = (n!==i); }
 }
