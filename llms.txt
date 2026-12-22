@@ -70,6 +70,12 @@
 - [Marketing em árabe](https://ayham-kanjo.github.io/ar/marketing/)
 - [Marketing in English](https://ayham-kanjo.github.io/en/marketing/)
 
+## Orçamento e guias de tradução
+
+- [Orçamento](https://yallaconecta.com/orcamento-traducao/)
+- [Translation guide](https://yallaconecta.com/en/arabic-portuguese-translation/)
+- [دليل الترجمة](https://yallaconecta.com/ar/tradutor-arabe-portugues/)
+
 ## Contato
 
 - WhatsApp: +55 41 99211-2999
