@@ -83,3 +83,15 @@
 - Não emite apostila (feita por cartório autorizado no Brasil, em qualquer estado)
 - Não realiza legalização consular (feita pelo Itamaraty e pelo consulado/embaixada)
 - Não registra documentos em cartório em nome do cliente
+
+## Idiomas e atendimento
+
+- [pt-BR início](https://yallaconecta.com/)
+- [pt-BR privacidade](https://yallaconecta.com/privacidade/)
+- [pt-BR cidadania](https://yallaconecta.com/cidadania-brasileira/)
+- [ar início](https://yallaconecta.com/ar/)
+- [ar privacidade](https://yallaconecta.com/ar/privacidade/)
+- [ar cidadania](https://yallaconecta.com/ar/cidadania-brasileira/)
+- [en início](https://yallaconecta.com/en/)
+- [en privacidade](https://yallaconecta.com/en/privacidade/)
+- [en cidadania](https://yallaconecta.com/en/cidadania-brasileira/)

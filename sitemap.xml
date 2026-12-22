@@ -131,4 +131,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+<url><loc>https://yallaconecta.com/privacidade/</loc></url>
+<url><loc>https://yallaconecta.com/cidadania-brasileira/</loc></url>
+<url><loc>https://yallaconecta.com/ar/privacidade/</loc></url>
+<url><loc>https://yallaconecta.com/ar/cidadania-brasileira/</loc></url>
+<url><loc>https://yallaconecta.com/en/privacidade/</loc></url>
+<url><loc>https://yallaconecta.com/en/cidadania-brasileira/</loc></url>
 </urlset>
