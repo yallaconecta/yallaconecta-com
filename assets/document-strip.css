@@ -1,0 +1,18 @@
+/* Document types remain readable when motion is disabled. */
+.strip.document-strip{display:flex;align-items:center;gap:12px;direction:ltr;padding:5px 20px;white-space:normal;letter-spacing:normal;background:#a61016;color:#fff}
+.document-strip-window{overflow:hidden;flex:1;min-width:0}
+.document-strip-track{display:flex;width:max-content;align-items:center;animation:document-scroll 42s linear infinite}
+.document-strip-track span{box-sizing:border-box;display:block;flex:none;min-width:calc(100vw - 100px);padding:8px 24px;text-align:center;white-space:nowrap}
+html[dir=rtl] .document-strip-track{animation-direction:reverse}
+@keyframes document-scroll{to{transform:translateX(-50%)}}
+.document-strip-toggle{flex:none;border:1px solid #fff;background:#801015;color:#fff;border-radius:6px;min-width:36px;min-height:36px;cursor:pointer;font:600 16px system-ui}
+.document-strip-toggle[hidden]{display:none}
+.document-strip-toggle:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.document-strip.is-paused .document-strip-track,.document-strip:focus-within .document-strip-track{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+ .document-strip-track{animation:none;transform:none;width:auto;display:block}
+ .document-strip-track span{white-space:normal;min-width:0;padding:8px;text-align:start}
+ .document-strip-track span[aria-hidden=true],.document-strip-toggle{display:none}
+}
+footer .footer-articles{margin-top:24px}
+footer .footer-articles ul{display:flex;flex-wrap:wrap;gap:8px 20px}
