@@ -210,6 +210,7 @@
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/artigos/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallaconecta.com/en/artigos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/artigos/"/>
   </url>
   <url>
@@ -253,6 +254,7 @@
     <loc>https://yallaconecta.com/ar/artigos/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallaconecta.com/en/artigos/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/artigos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/artigos/"/>
   </url>
@@ -774,7 +776,11 @@
   </url>
   <url>
     <loc>https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yallaconecta.com/en/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"/>
   </url>
   <url>
     <loc>https://yallaconecta.com/artigos/seo-multilingue-intencao-busca-mercado-arabe/</loc>
@@ -886,8 +892,9 @@
   </url>
   <url>
     <loc>https://yallaconecta.com/en/artigos/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yallaconecta.com/en/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yallaconecta.com/artigos/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yallaconecta.com/artigos/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://yallaconecta.com/ar/artigos/"/>
   </url>
