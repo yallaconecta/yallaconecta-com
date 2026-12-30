@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEO internacional técnico: hreflang, árabe da direita para a esquerda e um site que o Google entende em três idiomas | YallaConecta</title>
+<meta name="description" content="O que configurar para que a versão em árabe apareça no Golfo, a em português no Brasil e a em inglês no resto do mundo, sem que uma prejudique a outra">
+<link rel="canonical" href="https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"><link rel="icon" href="/favicon.png">
+<meta property="og:type" content="article"><meta property="og:title" content="SEO internacional técnico: hreflang, árabe da direita para a esquerda e um site que o Google entende em três idiomas"><meta property="og:description" content="O que configurar para que a versão em árabe apareça no Golfo, a em português no Brasil e a em inglês no resto do mundo, sem que uma prejudique a outra"><meta property="og:url" content="https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/"><meta property="og:image" content="https://yallaconecta.com/og.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5f3;color:#202020;font:17px/1.75 system-ui,sans-serif}header{background:#fff;border-bottom:1px solid #ddd}header div,main,footer div{max-width:820px;margin:auto;padding:18px 24px}header div{display:flex;justify-content:space-between;align-items:center}header img{width:85px;height:65px;object-fit:contain}main{padding-top:48px;padding-bottom:48px}h1,h2,h3{line-height:1.2}h1{font:600 clamp(38px,6vw,64px)/1.08 Georgia,serif;margin:12px 0 24px}h2{font:600 clamp(26px,4vw,36px)/1.2 Georgia,serif;margin-top:42px}h3{font-size:21px;margin-top:25px}a{color:#921515;text-underline-offset:3px}a:focus-visible{outline:3px solid #a31515;outline-offset:4px}.meta{color:#59514e;font-size:14px}.intro{font-size:20px}.cta{display:inline-block;background:#a51010;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}footer{border-top:1px solid #ddd;color:#59514e}blockquote{margin:24px 0;padding:4px 20px;border-left:3px solid #a51010;color:#3d3735}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:15px}th,td{border:1px solid #ddd;padding:8px 10px;text-align:left;vertical-align:top}th{background:#efeae7}.sig{margin-top:48px;padding-top:20px;border-top:1px solid #ddd;font-size:15px;color:#59514e}.sig strong{color:#202020}.serie{font-size:14px;color:#59514e}.nav{display:flex;justify-content:space-between;gap:16px;margin-top:36px;font-size:15px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SEO internacional técnico: hreflang, árabe da direita para a esquerda e um site que o Google entende em três idiomas", "description": "O que configurar para que a versão em árabe apareça no Golfo, a em português no Brasil e a em inglês no resto do mundo, sem que uma prejudique a outra", "datePublished": "2026-12-24", "author": {"@type": "Person", "name": "Mohamed Ayham Kanjo"}, "publisher": {"@type": "Organization", "name": "YallaConecta", "url": "https://yallaconecta.com/"}, "mainEntityOfPage": "https://yallaconecta.com/artigos/seo-internacional-tecnico-hreflang-arabe-direita-esquerda-site/", "inLanguage": "pt-BR", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Coluna Brasil & Mundo Árabe"}}</script></head>
+<body><header><div><a href="/"><img src="/logo.webp" alt="YallaConecta"></a><a href="/artigos/">Artigos</a></div></header>
+<main><article><p class="serie">Coluna Brasil &amp; Mundo Árabe · Artigo 66</p><p class="meta">Por Mohamed Ayham Kanjo · <time datetime="2026-12-24">24 de dezembro de 2026</time></p>
+<h1>SEO internacional técnico: hreflang, árabe da direita para a esquerda e um site que o Google entende em três idiomas</h1><p class="intro">O que configurar para que a versão em árabe apareça no Golfo, a em português no Brasil e a em inglês no resto do mundo, sem que uma prejudique a outra</p>
+<p>Ter um site em três idiomas é o começo. Fazer o Google mostrar a versão certa para cada pessoa é outra história. Já vi sites com uma ótima versão em árabe que nunca aparecia em Riad, porque o buscador mostrava a versão em inglês, ou nada. Este artigo trata da parte técnica, para quem cuida do site ou contrata quem cuida.</p>
+<h2>1. A estrutura de endereços</h2>
+<p>Há três modelos comuns:</p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Exemplo</th>
+<th>Quando usar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domínio por país</td>
+<td>site.com.br, site.sa</td>
+<td>Operação local forte em cada país</td>
+</tr>
+<tr>
+<td>Subdomínio</td>
+<td>ar.site.com</td>
+<td>Equipes ou sistemas separados</td>
+</tr>
+<tr>
+<td>Subpasta</td>
+<td>site.com/ar/</td>
+<td>A maioria das empresas</td>
+</tr>
+</tbody>
+</table>
+<p>Para a maioria das empresas, as subpastas são a escolha mais simples: concentram a autoridade num só domínio e facilitam a manutenção. É o modelo do yallaconecta.com, com o português na raiz e as pastas /ar/ e /en/.</p>
+<h2>2. Hreflang</h2>
+<p>O atributo hreflang diz ao Google quais páginas são versões umas das outras. Cada página precisa listar todas as suas versões, inclusive ela mesma:</p>
+<p><code>html
+&lt;link rel="alternate" hreflang="pt-BR" href="https://site.com/servicos/" /&gt;
+&lt;link rel="alternate" hreflang="ar" href="https://site.com/ar/servicos/" /&gt;
+&lt;link rel="alternate" hreflang="en" href="https://site.com/en/services/" /&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://site.com/en/services/" /&gt;</code></p>
+<p>Erros frequentes:</p>
+<ul>
+<li>esquecer a referência de volta (a página árabe aponta para a portuguesa, mas a portuguesa não aponta para a árabe);</li>
+<li>usar códigos errados, como "ar-AR" ou "pt-PT" para o Brasil;</li>
+<li>apontar o hreflang para páginas que redirecionam ou que estão bloqueadas.</li>
+</ul>
+<h2>3. O árabe da direita para a esquerda</h2>
+<ul>
+<li>use <code>&lt;html lang="ar" dir="rtl"&gt;</code> nas páginas em árabe;</li>
+<li>espelhe o layout: menus, setas, ícones de avançar e voltar;</li>
+<li>escolha fontes árabes legíveis na tela e carregue só os pesos necessários;</li>
+<li>cuide de números, telefones e trechos em latim dentro do texto árabe, que podem se embaralhar;</li>
+<li>teste formulários: o cursor e a validação precisam funcionar em RTL.</li>
+</ul>
+<h2>4. Conteúdo localizado, não duplicado</h2>
+<p>O Google não penaliza a mesma informação em idiomas diferentes, desde que cada versão seja escrita para o seu público. Mas uma tradução automática sem revisão costuma ter pouca qualidade e pouco resultado. Títulos, descrições e endereços das páginas também precisam ser traduzidos e pesquisados em cada idioma.</p>
+<h2>5. Dados estruturados</h2>
+<p>Marcações schema.org ajudam buscadores e assistentes de IA a entender quem é a empresa e o que ela oferece:</p>
+<ul>
+<li><code>Organization</code> ou <code>LocalBusiness</code> com nome, endereço, telefone e redes;</li>
+<li><code>Service</code> para cada serviço;</li>
+<li><code>Article</code> com autor e data para os artigos;</li>
+<li><code>FAQPage</code> para perguntas frequentes, quando fizer sentido.</li>
+</ul>
+<p>As marcações devem estar no idioma de cada página e bater com o que o visitante vê.</p>
+<h2>6. Velocidade e acesso móvel</h2>
+<p>No Golfo e no Brasil, a maior parte do acesso vem do celular. Imagens leves, fontes otimizadas e boa pontuação nas Core Web Vitals contam para o usuário e para o buscador.</p>
+<h2>7. Sitemap e Search Console</h2>
+<ul>
+<li>mantenha um sitemap.xml com todas as versões, atualizado a cada página nova;</li>
+<li>cadastre o site no Search Console e acompanhe o desempenho por país e por idioma;</li>
+<li>confira os relatórios de indexação: página que não está indexada não aparece.</li>
+</ul>
+<p>Na YallaConecta, aprendemos isso na prática: alguns artigos novos ficaram fora do sitemap durante um tempo e demoraram a aparecer. Hoje, cada publicação atualiza o sitemap automaticamente.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Devo redirecionar o visitante pelo idioma do navegador?</strong> Evite redirecionamento automático forçado. Prefira sugerir a versão certa e deixar o seletor de idioma visível.</p>
+<p><strong>O hreflang garante que a página certa aparece?</strong> É um sinal forte, não uma garantia. Conteúdo de qualidade e links locais completam o trabalho.</p>
+<p><strong>Vale ter domínio .sa ou .ae?</strong> Pode ajudar em operações locais fortes, mas exige registro local e manutenção separada.</p>
+<h2>Vocabulário básico</h2>
+<table>
+<thead>
+<tr>
+<th>Português</th>
+<th>Árabe</th>
+<th>Pronúncia aproximada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Site</td>
+<td>موقع إلكتروني</td>
+<td>mawqi' iliktrūnī</td>
+</tr>
+<tr>
+<td>Domínio</td>
+<td>نطاق</td>
+<td>nitāq</td>
+</tr>
+<tr>
+<td>Da direita para a esquerda</td>
+<td>من اليمين إلى اليسار</td>
+<td>min al-yamīn ilā al-yasār</td>
+</tr>
+<tr>
+<td>Indexação</td>
+<td>فهرسة</td>
+<td>fahrasa</td>
+</tr>
+<tr>
+<td>Velocidade</td>
+<td>سرعة</td>
+<td>sur'a</td>
+</tr>
+<tr>
+<td>Idioma</td>
+<td>لغة</td>
+<td>lugha</td>
+</tr>
+</tbody>
+</table>
+<h2>Conclusão</h2>
+<p>Um site trilíngue bem configurado é o que permite que a mesma empresa seja encontrada em Riad, em São Paulo e em Londres, cada uma na sua língua. A parte técnica não aparece para o visitante, mas decide se ele chega.</p>
+<p>A YallaConecta cria e revisa sites em árabe, português e inglês, com estrutura técnica pensada para busca e para IA.</p>
+<p><em>Yalla</em>, que o seu site fale com o Google em três línguas.</p>
+<h2>Fontes consultadas</h2>
+<ul>
+<li>Google Search Central: <a href="https://developers.google.com/search/docs/specialty/international/localized-versions?hl=pt-br">Informar o Google sobre versões localizadas da sua página</a></li>
+<li>Google Search Central: <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=pt-br">Sites multirregionais e multilíngues</a></li>
+<li>W3C: <a href="https://www.w3.org/International/questions/qa-html-dir">Structural markup and right-to-left text in HTML</a></li>
+</ul>
+<hr />
+<p class="sig"><strong>Mohamad Ayham Kanjo</strong><br>Tradutor árabe-português | Comunicação intercultural | Marketing | Administração | Relações internacionais | Brasil e Oriente Médio<br>Diretor da YallaConecta, Curitiba (PR), Joinville e Itapoá (SC), São Paulo (SP)<br>Centro Autorizado CIMA do Institut du monde arabe no Brasil<br>CNPJ 63.876.489/0001-80 | JUCESC</p>
+<p><a class="cta" href="https://wa.me/5541992112999?text=Ol%C3%A1%2C%20li%20um%20artigo%20da%20YallaConecta%20e%20quero%20um%20or%C3%A7amento.">Falar com a YallaConecta pelo WhatsApp</a></p>
+<nav class="nav" aria-label="Artigos da série"><a href="/artigos/pesquisa-palavras-chave-arabe-portugues-ingles-metodo-completo/">Anterior: Pesquisa de palavras-chave em árabe, português e inglês: o método completo</a><a href="/artigos/funil-b2b-entre-brasil-golfo-primeiro-contato-contrato/">Próximo: O funil B2B entre o Brasil e o Golfo: do primeiro contato ao contrato</a></nav>
+</article></main><footer><div>© 2026 YallaConecta · <a href="/">Página inicial</a> · <a href="/artigos/">Todos os artigos</a></div></footer></body></html>
